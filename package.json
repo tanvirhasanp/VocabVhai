@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node -e \"require('fs').existsSync('node_modules/vite/package.json')||require('child_process').execSync('npm ci --no-audit --no-fund',{stdio:'inherit'})\"",
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run"
