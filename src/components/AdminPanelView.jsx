@@ -27,10 +27,16 @@ import {
   parseBulkVocabLines,
   selectQuestionsFromWordBank,
 } from '../data/greVocabData';
+import FirebaseSettingsCard from './FirebaseSettingsCard';
 
 export default function AdminPanelView({
   exams,
   initialExamId,
+  firebaseStatus,
+  isSyncing,
+  syncInfo,
+  onSyncFirebase,
+  onFirebaseConfigChanged,
   onSaveExam,
   onDeleteExam,
   onResetDefaults,
@@ -1148,6 +1154,14 @@ export default function AdminPanelView({
           </table>
         </div>
       </div>
+
+      <FirebaseSettingsCard
+        firebaseStatus={firebaseStatus}
+        isSyncing={isSyncing}
+        syncInfo={syncInfo}
+        onSyncFirebase={onSyncFirebase}
+        onConfigChanged={onFirebaseConfigChanged}
+      />
     </div>
   );
 }

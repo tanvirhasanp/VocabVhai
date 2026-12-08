@@ -3,31 +3,59 @@ import {
   CheckCircle2,
   XCircle,
   Eye,
-  Lock,
   Trash2,
   ClipboardList,
+  RefreshCw,
 } from 'lucide-react';
+import {
+  formatCleanTitle,
+  formatSetNameOnly,
+  resolveRecordCategory,
+  resolveWordRangeLabel,
+} from '../utils/leaderboard';
 import { formatPercentage, formatScore } from '../utils/markingEngine';
 
-export default function HistoryView({ results, onViewResult, onClearHistory }) {
+export default function HistoryView({
+  results,
+  firebaseStatus,
+  isSyncing,
+  onSyncFirebase,
+  onViewResult,
+  onDeleteResult,
+  onClearHistory,
+}) {
   return (
     <div className="stack" style={{ gap: 20 }}>
       <div className="page-header" style={{ marginBottom: 0 }}>
         <div>
           <h1 className="page-title">Examination History</h1>
           <p className="page-desc">
-            Every submitted attempt stores its own marking configuration snapshot. Scores
-            remain consistent across the Result Page, Dashboard, and Exam History even if
-            an administrator updates an exam&apos;s rules later.
+            Every submitted attempt stores its score, category (Fixed vs Custom), and
+            bilingual review. Records are kept for 7 days and refreshed automatically.
           </p>
         </div>
 
-        {results.length > 0 && (
-          <button className="btn btn-danger btn-sm" onClick={onClearHistory}>
-            <Trash2 size={14} />
-            Clear History
-          </button>
-        )}
+        <div className="row-gap">
+          <span className="pill pill-success">
+            <span className="live-dot" /> Live Firestore
+          </span>
+          {firebaseStatus?.configured && (
+            <button
+              className="btn btn-primary btn-sm"
+              disabled={isSyncing}
+              onClick={onSyncFirebase}
+            >
+              <RefreshCw size={14} />
+              {isSyncing ? 'Syncing...' : 'Refresh'}
+            </button>
+          )}
+          {results.length > 0 && (
+            <button className="btn btn-danger btn-sm" onClick={onClearHistory}>
+              <Trash2 size={14} />
+              Clear History
+            </button>
+          )}
+        </div>
       </div>
 
       {results.length === 0 ? (
@@ -36,10 +64,10 @@ export default function HistoryView({ results, onViewResult, onClearHistory }) {
             size={36}
             style={{ color: '#94a3b8', marginBottom: 10 }}
           />
-          <h3 style={{ margin: '0 0 6px', fontSize: 17 }}>No Exam Attempts Yet</h3>
+          <h3 style={{ margin: '0 0 6px', fontSize: 17 }}>No Active Exam Attempts</h3>
           <p className="text-muted" style={{ margin: 0, fontSize: 14 }}>
-            Complete any published GRE Vocabulary examination from the Dashboard to see
-            your detailed score breakdown and snapshot history here.
+            Complete any Fixed or Custom Range examination from the Dashboard to see
+            your history and leaderboard ranking.
           </p>
         </div>
       ) : (
@@ -47,11 +75,11 @@ export default function HistoryView({ results, onViewResult, onClearHistory }) {
           <table className="table">
             <thead>
               <tr>
-                <th>Examination &amp; Date</th>
-                <th>Stored Marking Snapshot</th>
-                <th>Breakdown (C / W / U)</th>
-                <th>Final Score</th>
-                <th>Max Marks</th>
+                <th>Candidate</th>
+                <th>Examination</th>
+                <th>Category</th>
+                <th>Range</th>
+                <th>Score</th>
                 <th>Percentage</th>
                 <th>Pass / Fail</th>
                 <th style={{ textAlign: 'right' }}>Action</th>
@@ -59,46 +87,40 @@ export default function HistoryView({ results, onViewResult, onClearHistory }) {
             </thead>
             <tbody>
               {results.map((r) => {
-                const snap = r.markingSnapshot;
+                const cat = resolveRecordCategory(r);
+                const rangeLabel = formatCleanTitle(resolveWordRangeLabel(r));
                 return (
                   <tr key={r.id}>
                     <td>
-                      <div style={{ fontWeight: 700 }}>{r.examTitle}</div>
+                      <div style={{ fontWeight: 700 }}>
+                        {r.candidateName || 'Anonymous Candidate'}
+                      </div>
                       <div className="text-muted" style={{ fontSize: 12 }}>
                         {new Date(r.submittedAt).toLocaleString()}
                       </div>
                     </td>
                     <td>
-                      <div className="row-gap" style={{ gap: 6 }}>
-                        <span className="pill">
-                          <Lock size={11} /> Snapshot
-                        </span>
-                      </div>
-                      <div className="mono text-muted" style={{ fontSize: 12, marginTop: 4 }}>
-                        +{formatScore(snap.correctMarks)} /{' '}
-                        {snap.enableNegativeMarking
-                          ? `-${formatScore(snap.negativeMarks)}`
-                          : '0.00 (Off)'}{' '}
-                        / {formatScore(snap.unansweredMarks)}
+                      <div style={{ fontWeight: 700 }}>
+                        {formatSetNameOnly(r.examTitle)}
                       </div>
                     </td>
-                    <td className="mono">
-                      <span className="text-success" title="Correct">
-                        {r.correctAnswers}
-                      </span>{' '}
-                      /{' '}
-                      <span className="text-danger" title="Wrong">
-                        {r.wrongAnswers}
-                      </span>{' '}
-                      / <span title="Unanswered">{r.unansweredQuestions}</span>
+                    <td>
+                      <span
+                        className={`pill ${cat === 'fixed' ? 'pill-success' : 'pill-warning'
+                          }`}
+                      >
+                        {cat === 'fixed' ? 'Fixed Exam' : 'Custom Range'}
+                      </span>
+                    </td>
+                    <td className="mono" style={{ fontSize: 13 }}>
+                      {rangeLabel}
                     </td>
                     <td
                       className={`mono ${r.finalScore < 0 ? 'text-danger' : ''}`}
                       style={{ fontWeight: 800 }}
                     >
-                      {formatScore(r.finalScore)}
+                      {formatScore(r.finalScore)} / {formatScore(r.maximumPossibleMarks)}
                     </td>
-                    <td className="mono">{formatScore(r.maximumPossibleMarks)}</td>
                     <td
                       className={`mono ${r.percentage < 0 ? 'text-danger' : ''}`}
                       style={{ fontWeight: 700 }}
@@ -120,14 +142,26 @@ export default function HistoryView({ results, onViewResult, onClearHistory }) {
                         <span className="pill">Not Configured</span>
                       )}
                     </td>
-                    <td style={{ textAlign: 'right' }}>
-                      <button
-                        className="btn btn-sm btn-primary"
-                        onClick={() => onViewResult(r.id)}
-                      >
-                        <Eye size={14} />
-                        Result Page
-                      </button>
+                    <td style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>
+                      <div className="row-gap" style={{ justifyContent: 'flex-end', gap: 6 }}>
+                        <button
+                          className="btn btn-sm btn-primary"
+                          onClick={() => onViewResult(r.id)}
+                        >
+                          <Eye size={14} />
+                          Result
+                        </button>
+                        {onDeleteResult && (
+                          <button
+                            className="btn btn-sm btn-danger"
+                            title="Delete this attempt"
+                            onClick={() => onDeleteResult(r.id)}
+                          >
+                            <Trash2 size={14} />
+                            Delete
+                          </button>
+                        )}
+                      </div>
                     </td>
                   </tr>
                 );

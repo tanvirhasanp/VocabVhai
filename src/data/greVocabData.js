@@ -198,6 +198,107 @@ export const INITIAL_EXAMS = [
 export const WORD_RANGE_MIN = 1;
 export const WORD_RANGE_MAX = gre333Words.length; // 333
 
+export const FIXED_SET_SIZE = 10;
+
+export const FIXED_10_WORD_SETS = (() => {
+  const sets = [];
+  for (let start = 1, setNumber = 1; start <= WORD_RANGE_MAX; start += FIXED_SET_SIZE, setNumber += 1) {
+    const end = Math.min(WORD_RANGE_MAX, start + FIXED_SET_SIZE - 1);
+    const first = gre333Words[start - 1];
+    const last = gre333Words[end - 1];
+    const startPad = String(start).padStart(2, '0');
+    const endPad = String(end).padStart(2, '0');
+    const shortLabel = `${startPad}–${endPad}`;
+    sets.push({
+      id: `set-${start}-${end}`,
+      setNumber,
+      start,
+      end,
+      count: end - start + 1,
+      label: `Set ${setNumber} (${shortLabel})`,
+      shortLabel,
+      firstWord: first?.word || '',
+      lastWord: last?.word || '',
+    });
+  }
+  return sets;
+})();
+
+/**
+ * Resolves sorted Fixed Set objects from an array of set IDs and builds canonical metadata.
+ */
+export function resolveFixedSetsSelection(setIds = []) {
+  const idSet = new Set(setIds);
+  const selectedSets = FIXED_10_WORD_SETS.filter((s) => idSet.has(s.id));
+  const totalWords = selectedSets.reduce((sum, s) => sum + s.count, 0);
+  const rangeSummary = selectedSets.map((s) => s.shortLabel).join(' + ');
+  const canonicalId =
+    selectedSets.length === 1
+      ? `fixed-set:${selectedSets[0].start}-${selectedSets[0].end}`
+      : `fixed-sets:${selectedSets.map((s) => `${s.start}-${s.end}`).join('+')}`;
+
+  let title = 'Set';
+  if (selectedSets.length === 1) {
+    const s = selectedSets[0];
+    title = `Set ${s.setNumber} (${s.shortLabel})`;
+  } else if (selectedSets.length > 1) {
+    title =
+      selectedSets.length <= 4
+        ? `${selectedSets.map((s) => `Set ${s.setNumber}`).join(', ')} (${rangeSummary})`
+        : `Merged Sets (${selectedSets.length} sets • ${totalWords} words)`;
+  }
+
+  return {
+    selectedSets,
+    totalWords,
+    rangeSummary,
+    canonicalId,
+    title,
+  };
+}
+
+/**
+ * Generates questions by merging one or more Fixed 10-Word Sets (e.g. 1-10 + 11-20).
+ */
+export function generateMergedSetQuestions({
+  setIds = [],
+  shuffle = false,
+  repeatMode = false,
+  repeatRounds = 2,
+} = {}) {
+  const { selectedSets } = resolveFixedSetsSelection(setIds);
+  if (selectedSets.length === 0) return [];
+
+  const baseQuestions = ALL_333_QUESTIONS.filter((q) =>
+    selectedSets.some((s) => q.docNo >= s.start && q.docNo <= s.end)
+  ).map((q) => ({ ...q }));
+
+  let generated = baseQuestions;
+
+  if (repeatMode) {
+    const rounds = Math.max(2, Math.min(5, Math.trunc(Number(repeatRounds) || 2)));
+    const repeated = [];
+    for (let r = 1; r <= rounds; r += 1) {
+      for (const q of baseQuestions) {
+        repeated.push({
+          ...q,
+          id: r === 1 ? q.id : `${q.id}-rep-${r}`,
+        });
+      }
+    }
+    generated = repeated;
+  }
+
+  if (shuffle) {
+    for (let i = generated.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [generated[i], generated[j]] = [generated[j], generated[i]];
+    }
+  }
+
+  return generated;
+}
+
 export const QUICK_WORD_RANGES = [
   { id: 'first-14', label: 'First 14 Words', start: 1, end: 14 },
   { id: 'first-50', label: 'First 50 Words', start: 1, end: 50 },

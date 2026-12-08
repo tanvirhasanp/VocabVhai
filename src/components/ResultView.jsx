@@ -4,7 +4,6 @@ import {
   CheckCircle2,
   XCircle,
   Lock,
-  Calculator,
   RotateCcw,
 } from 'lucide-react';
 import {
@@ -12,6 +11,7 @@ import {
   formatScore,
   formatSignedScore,
 } from '../utils/markingEngine';
+import { formatCleanTitle } from '../utils/leaderboard';
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -58,7 +58,7 @@ export default function ResultView({ result, onBack, onRetake }) {
               <Lock size={12} /> Immutable Snapshot Saved
             </span>
           </div>
-          <h1 className="page-title">{result.examTitle} — Result</h1>
+          <h1 className="page-title">{formatCleanTitle(result.examTitle)} — Result</h1>
           <p className="page-desc">
             Submitted on {new Date(result.submittedAt).toLocaleString()} • Time spent:{' '}
             {Math.floor(result.timeSpentSeconds / 60)}m {result.timeSpentSeconds % 60}s
@@ -74,15 +74,7 @@ export default function ResultView({ result, onBack, onRetake }) {
       </div>
 
       {/* Hero Score & Pass/Fail Banner */}
-      <div
-        className="card"
-        style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
-          gap: 18,
-          alignItems: 'center',
-        }}
-      >
+      <div className="card result-hero-card">
         <div>
           <div className="stat-label">Final Score</div>
           <div
@@ -212,79 +204,6 @@ export default function ResultView({ result, onBack, onRetake }) {
         </div>
       </div>
 
-      {/* Transparent Formula Calculation Box */}
-      <div className="card stack">
-        <div className="row-between">
-          <div className="row-gap">
-            <Calculator size={18} className="text-primary" />
-            <h2 style={{ margin: 0, fontSize: 18, fontWeight: 700 }}>
-              Transparent Score Calculation
-            </h2>
-          </div>
-          <span className="text-muted" style={{ fontSize: 12.5 }}>
-            Intermediate values unrounded; final display rounded to 2 decimal places
-          </span>
-        </div>
-
-        <div className="formula-box">
-          <div>
-            Final Score = (Correct × Correct Marks) - (Wrong × Negative Marks) +
-            (Unanswered × Unanswered Marks)
-          </div>
-          <div style={{ marginTop: 8 }}>
-            Correct Marks:{' '}
-            <span className="formula-pos">
-              {result.correctAnswers} × {snap.correctMarks} ={' '}
-              {result.marksFromCorrectRaw}
-            </span>
-          </div>
-          <div>
-            Wrong Deduction:{' '}
-            <span className="formula-neg">
-              {result.wrongAnswers} ×{' '}
-              {snap.enableNegativeMarking ? snap.negativeMarks : 0} ={' '}
-              {result.marksDeductedWrongRaw}
-            </span>
-            {!snap.enableNegativeMarking && ' (Negative marking disabled)'}
-          </div>
-          <div>
-            Unanswered Marks:{' '}
-            <span className="formula-highlight">
-              {result.unansweredQuestions} × {snap.unansweredMarks} ={' '}
-              {result.marksFromUnansweredRaw}
-            </span>
-          </div>
-          <div style={{ marginTop: 8, borderTop: '1px solid #334155', paddingTop: 8 }}>
-            Final Score = {result.marksFromCorrectRaw} - {result.marksDeductedWrongRaw} +{' '}
-            {result.marksFromUnansweredRaw} ={' '}
-            <span className={isNegativeScore ? 'formula-neg' : 'formula-pos'}>
-              {formatScore(result.finalScore)}
-            </span>
-          </div>
-          <div>
-            Percentage = ({result.finalScoreRaw} ÷ {result.maximumPossibleMarksRaw}) × 100
-            ={' '}
-            <span className={isNegativePct ? 'formula-neg' : 'formula-highlight'}>
-              {formatPercentage(result.percentage)}
-            </span>
-          </div>
-        </div>
-
-        <div className="alert alert-info">
-          <Lock size={16} style={{ flexShrink: 0, marginTop: 2 }} />
-          <span>
-            <strong>Snapshot Guarantee:</strong> This result permanently stores the marking
-            configuration active at submission (+{formatScore(snap.correctMarks)} correct,{' '}
-            {snap.enableNegativeMarking
-              ? `-${formatScore(snap.negativeMarks)} wrong`
-              : '0.00 wrong (disabled)'}
-            , {formatScore(snap.unansweredMarks)} unanswered, Max{' '}
-            {formatScore(snap.maximumMarks)}). Editing the exam&apos;s marking settings in
-            the Admin Panel later will not change this historical score.
-          </span>
-        </div>
-      </div>
-
       {/* Question-by-Question Bilingual Review Cards */}
       <div className="stack" style={{ gap: 14 }}>
         <div className="card" style={{ padding: '18px 22px' }}>
@@ -307,30 +226,32 @@ export default function ResultView({ result, onBack, onRetake }) {
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
               />
-              <button
-                className={`btn btn-sm ${filter === 'all' ? 'btn-primary' : ''}`}
-                onClick={() => setFilter('all')}
-              >
-                All ({result.totalQuestions})
-              </button>
-              <button
-                className={`btn btn-sm ${filter === 'correct' ? 'btn-primary' : ''}`}
-                onClick={() => setFilter('correct')}
-              >
-                Correct ({result.correctAnswers})
-              </button>
-              <button
-                className={`btn btn-sm ${filter === 'wrong' ? 'btn-primary' : ''}`}
-                onClick={() => setFilter('wrong')}
-              >
-                Wrong ({result.wrongAnswers})
-              </button>
-              <button
-                className={`btn btn-sm ${filter === 'unanswered' ? 'btn-primary' : ''}`}
-                onClick={() => setFilter('unanswered')}
-              >
-                Unanswered ({result.unansweredQuestions})
-              </button>
+              <div className="result-filter-buttons">
+                <button
+                  className={`btn btn-sm ${filter === 'all' ? 'btn-primary' : ''}`}
+                  onClick={() => setFilter('all')}
+                >
+                  All ({result.totalQuestions})
+                </button>
+                <button
+                  className={`btn btn-sm ${filter === 'correct' ? 'btn-primary' : ''}`}
+                  onClick={() => setFilter('correct')}
+                >
+                  Correct ({result.correctAnswers})
+                </button>
+                <button
+                  className={`btn btn-sm ${filter === 'wrong' ? 'btn-primary' : ''}`}
+                  onClick={() => setFilter('wrong')}
+                >
+                  Wrong ({result.wrongAnswers})
+                </button>
+                <button
+                  className={`btn btn-sm ${filter === 'unanswered' ? 'btn-primary' : ''}`}
+                  onClick={() => setFilter('unanswered')}
+                >
+                  Unanswered ({result.unansweredQuestions})
+                </button>
+              </div>
             </div>
           </div>
         </div>

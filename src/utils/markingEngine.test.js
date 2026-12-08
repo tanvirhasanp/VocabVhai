@@ -10,13 +10,23 @@ import {
 } from './markingEngine';
 import {
   ALL_333_QUESTIONS,
+  FIXED_10_WORD_SETS,
   INITIAL_EXAMS,
   QUICK_WORD_RANGES,
+  generateMergedSetQuestions,
   generateWordRangeQuestions,
   parseBulkVocabLines,
+  resolveFixedSetsSelection,
   selectQuestionsFromWordBank,
   validateWordRange,
 } from '../data/greVocabData';
+import {
+  RETENTION_MS,
+  buildCategoryLeaderboard,
+  computeExpiresAt,
+  filterActiveHistory,
+  isRecordExpired,
+} from './leaderboard';
 
 describe('Dynamic Marking & Negative Marking Engine', () => {
   it('calculates the exact prompt example: 35 correct, 10 wrong, 5 unanswered (+1 / -0.25 / 0) = 32.50', () => {
@@ -270,5 +280,133 @@ describe('Dynamic Marking & Negative Marking Engine', () => {
     });
     expect(qRepeated.length).toBe(28);
     expect(new Set(qRepeated.map((q) => q.id)).size).toBe(28);
+  });
+
+  it('enforces 7-day history expiry and builds separate Fixed vs Custom leaderboards', () => {
+    const baseMs = new Date('2026-12-01T10:00:00.000Z').getTime();
+    const submittedIso = new Date(baseMs).toISOString();
+    const expiresIso = computeExpiresAt(submittedIso);
+    expect(new Date(expiresIso).getTime() - baseMs).toBe(RETENTION_MS);
+
+    expect(isRecordExpired({ submittedAt: submittedIso, expiresAt: expiresIso }, baseMs + RETENTION_MS - 1000)).toBe(false);
+    expect(isRecordExpired({ submittedAt: submittedIso, expiresAt: expiresIso }, baseMs + RETENTION_MS + 1000)).toBe(true);
+
+    const records = [
+      {
+        id: 'old-expired',
+        candidateName: 'Old User',
+        examId: 'exam-gre-part-1',
+        examTitle: 'Part 1',
+        examCategory: 'fixed',
+        percentage: 95,
+        percentageRaw: 95,
+        finalScore: 47.5,
+        finalScoreRaw: 47.5,
+        timeSpentSeconds: 300,
+        submittedAt: submittedIso,
+        expiresAt: expiresIso,
+      },
+      {
+        id: 'fixed-a',
+        candidateName: 'Alice',
+        examId: 'exam-gre-part-1',
+        examTitle: 'Part 1',
+        examCategory: 'fixed',
+        percentage: 80,
+        percentageRaw: 80,
+        finalScore: 40,
+        finalScoreRaw: 40,
+        timeSpentSeconds: 420,
+        submittedAt: new Date(baseMs + RETENTION_MS - 10000).toISOString(),
+        expiresAt: computeExpiresAt(new Date(baseMs + RETENTION_MS - 10000).toISOString()),
+      },
+      {
+        id: 'fixed-b',
+        candidateName: 'Bob',
+        examId: 'exam-gre-part-1',
+        examTitle: 'Part 1',
+        examCategory: 'fixed',
+        percentage: 80,
+        percentageRaw: 80,
+        finalScore: 40,
+        finalScoreRaw: 40,
+        timeSpentSeconds: 300, // Faster than Alice -> ranks #1
+        submittedAt: new Date(baseMs + RETENTION_MS - 5000).toISOString(),
+        expiresAt: computeExpiresAt(new Date(baseMs + RETENTION_MS - 5000).toISOString()),
+      },
+      {
+        id: 'custom-c',
+        candidateName: 'Charlie',
+        examId: 'exam-gre-part-1',
+        examTitle: 'Custom Range',
+        examCategory: 'custom',
+        wordRangeLabel: 'Words #15–#32',
+        percentage: 90,
+        percentageRaw: 90,
+        finalScore: 16.2,
+        finalScoreRaw: 16.2,
+        timeSpentSeconds: 200,
+        submittedAt: new Date(baseMs + RETENTION_MS - 5000).toISOString(),
+        expiresAt: computeExpiresAt(new Date(baseMs + RETENTION_MS - 5000).toISOString()),
+      },
+    ];
+
+    const checkNow = baseMs + RETENTION_MS + 1000;
+    expect(filterActiveHistory(records, checkNow).map((r) => r.id)).toEqual([
+      'fixed-a',
+      'fixed-b',
+      'custom-c',
+    ]);
+
+    const fixedBoard = buildCategoryLeaderboard(records, {
+      category: 'fixed',
+      nowMs: checkNow,
+    });
+    expect(fixedBoard.map((r) => [r.rank, r.candidateName])).toEqual([
+      [1, 'Bob'],
+      [2, 'Alice'],
+    ]);
+
+    const customBoard = buildCategoryLeaderboard(records, {
+      category: 'custom',
+      nowMs: checkNow,
+    });
+    expect(customBoard.map((r) => [r.rank, r.candidateName, r.wordRangeLabel])).toEqual([
+      [1, 'Charlie', 'Words #15–#32'],
+    ]);
+  });
+
+  it('builds 34 fixed 10-word sets (1-10..331-333) and merges multiple sets cleanly', () => {
+    expect(FIXED_10_WORD_SETS.length).toBe(34);
+    expect(FIXED_10_WORD_SETS[0].shortLabel).toBe('01–10');
+    expect(FIXED_10_WORD_SETS[1].shortLabel).toBe('11–20');
+    expect(FIXED_10_WORD_SETS[33].shortLabel).toBe('331–333');
+    expect(FIXED_10_WORD_SETS[33].count).toBe(3);
+
+    const totalAcrossSets = FIXED_10_WORD_SETS.reduce((acc, s) => acc + s.count, 0);
+    expect(totalAcrossSets).toBe(333);
+
+    // Merging out-of-order set IDs normalizes order cleanly
+    const meta = resolveFixedSetsSelection(['set-11-20', 'set-1-10']);
+    expect(meta.totalWords).toBe(20);
+    expect(meta.rangeSummary).toBe('01–10 + 11–20');
+    expect(meta.title).toBe('Set 1, Set 2 (01–10 + 11–20)');
+    expect(meta.canonicalId).toBe('fixed-sets:1-10+11-20');
+
+    const merged20 = generateMergedSetQuestions({
+      setIds: ['set-11-20', 'set-1-10'],
+    });
+    expect(merged20.length).toBe(20);
+    expect(merged20[0].docNo).toBe(1);
+    expect(merged20[19].docNo).toBe(20);
+
+    // Non-contiguous merge: 1-10 + 331-333 = 13 words
+    const mergedNonContig = generateMergedSetQuestions({
+      setIds: ['set-1-10', 'set-331-333'],
+    });
+    expect(mergedNonContig.length).toBe(13);
+    expect(mergedNonContig.map((q) => q.docNo)).toEqual([
+      1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 331, 332, 333,
+    ]);
   });
 });

@@ -1,16 +1,19 @@
-import React from 'react';
+import React, { useMemo, useState } from 'react';
 import {
   Play,
-  BookOpen,
-  Clock,
   CheckCircle2,
   XCircle,
   Sliders,
   History,
   Award,
+  ListChecks,
 } from 'lucide-react';
-import MarkingSummaryStrip from './MarkingSummaryStrip';
+import {
+  FIXED_10_WORD_SETS,
+  resolveFixedSetsSelection,
+} from '../data/greVocabData';
 import { formatPercentage, formatScore, roundToTwo } from '../utils/markingEngine';
+import { formatSetNameOnly } from '../utils/leaderboard';
 
 export default function DashboardView({
   exams,
@@ -21,6 +24,20 @@ export default function DashboardView({
   onNavigate,
 }) {
   const publishedExams = exams.filter((e) => e.status === 'published');
+  const [quickSetIds, setQuickSetIds] = useState([FIXED_10_WORD_SETS[0].id]);
+
+  const defaultBaseExam = publishedExams[0] || exams[0];
+
+  const quickSummary = useMemo(
+    () => resolveFixedSetsSelection(quickSetIds),
+    [quickSetIds]
+  );
+
+  const toggleQuickSet = (id) => {
+    setQuickSetIds((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+    );
+  };
 
   const totalAttempts = results.length;
   const averagePercentage =
@@ -31,8 +48,8 @@ export default function DashboardView({
   const bestResult =
     totalAttempts > 0
       ? results.reduce((best, curr) =>
-          curr.percentageRaw > best.percentageRaw ? curr : best
-        )
+        curr.percentageRaw > best.percentageRaw ? curr : best
+      )
       : null;
 
   const configuredPassResults = results.filter((r) => r.passStatus !== null);
@@ -46,42 +63,34 @@ export default function DashboardView({
     <div className="stack" style={{ gap: 28 }}>
       <div className="page-header" style={{ marginBottom: 0 }}>
         <div>
-          <h1 className="page-title">GRE Vocabulary Examination Portal</h1>
+          <h1 className="page-title">VocabVhai</h1>
           <p className="page-desc">
-            Practice Barron&apos;s High-Frequency GRE Vocabulary with per-exam dynamic marking,
-            configurable negative penalties, and immutable snapshot-based results.
+            Practice Barron&apos;s High-Frequency GRE Vocabulary (333 Words) with Fixed
+            10-Word Sets, Custom Word Ranges, and Dynamic Marking.
           </p>
         </div>
         <div className="page-header-actions">
           <button
             className="btn btn-primary btn-hero-action"
             disabled={publishedExams.length === 0}
-            onClick={() => publishedExams[0] && onStartExam(publishedExams[0])}
+            onClick={() => publishedExams[0] && onStartExam(publishedExams[0], 'custom')}
           >
             <Play size={16} />
             Custom Range Exam
           </button>
+          <button className="btn" onClick={() => onNavigate('leaderboard')}>
+            <Award size={16} />
+            Leaderboard
+          </button>
           <button className="btn" onClick={() => onNavigate('history')}>
             <History size={16} />
-            Exam History ({results.length})
-          </button>
-          <button className="btn" onClick={() => onNavigate('admin')}>
-            <Sliders size={16} />
-            Admin Panel
+            History ({results.length})
           </button>
         </div>
       </div>
 
       {/* Consistent Summary Stats from Stored Result Snapshots */}
       <div className="stats-grid" style={{ marginBottom: 0 }}>
-        <div className="stat-card">
-          <div className="stat-label">Published Exams</div>
-          <div className="stat-value mono">{publishedExams.length}</div>
-          <div className="stat-sub">
-            {exams.length - publishedExams.length} draft exam(s) in Admin Panel
-          </div>
-        </div>
-
         <div className="stat-card">
           <div className="stat-label">Completed Attempts</div>
           <div className="stat-value mono">{totalAttempts}</div>
@@ -91,9 +100,8 @@ export default function DashboardView({
         <div className="stat-card">
           <div className="stat-label">Average Percentage</div>
           <div
-            className={`stat-value mono ${
-              averagePercentage !== null && averagePercentage < 0 ? 'text-danger' : ''
-            }`}
+            className={`stat-value mono ${averagePercentage !== null && averagePercentage < 0 ? 'text-danger' : ''
+              }`}
           >
             {averagePercentage !== null ? formatPercentage(averagePercentage) : '—'}
           </div>
@@ -117,101 +125,117 @@ export default function DashboardView({
         </div>
       </div>
 
-      {/* Published Examinations */}
-      <section className="stack" style={{ gap: 14 }}>
-        <div className="row-between">
+      {/* Fixed 10-Word Sets (1-10, 11-20, ..., 331-333) & Merge Launcher */}
+      {publishedExams.length > 0 && (
+        <section className="card stack" style={{ gap: 14 }}>
+          <div className="row-between">
+            <div>
+              <div className="row-gap" style={{ marginBottom: 4 }}>
+                <ListChecks size={18} className="text-primary" />
+                <h2 style={{ margin: 0, fontSize: 18, fontWeight: 800 }}>
+                  Fixed 10-Word Sets (1–10, 11–20, ..., 331–333) &amp; Merge
+                </h2>
+              </div>
+              <p className="text-muted" style={{ margin: 0, fontSize: 13 }}>
+                Choose any 10-word set from the dropdown or click multiple sets to merge
+                them (e.g. 1–10 + 11–20).
+              </p>
+            </div>
+            <span className="pill pill-primary mono">
+              {quickSummary.selectedSets.length} Set(s) • {quickSummary.totalWords} Words
+            </span>
+          </div>
+
+          <div className="form-grid" style={{ alignItems: 'end' }}>
+            <div className="field field-span-2">
+              <label className="field-label">Select Fixed Set (Dropdown)</label>
+              <select
+                className="select"
+                value={
+                  quickSummary.selectedSets.length === 1
+                    ? quickSummary.selectedSets[0].id
+                    : ''
+                }
+                onChange={(e) => {
+                  if (e.target.value) setQuickSetIds([e.target.value]);
+                }}
+              >
+                {quickSummary.selectedSets.length !== 1 && (
+                  <option value="">
+                    Merged: {quickSummary.rangeSummary} ({quickSummary.totalWords} words)
+                  </option>
+                )}
+                {FIXED_10_WORD_SETS.map((s) => (
+                  <option key={s.id} value={s.id}>
+                    {s.label} — {s.firstWord} → {s.lastWord}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="row-gap">
+              <button
+                type="button"
+                className="btn btn-primary"
+                style={{ flex: 1 }}
+                disabled={quickSummary.selectedSets.length === 0 || !defaultBaseExam}
+                onClick={() =>
+                  defaultBaseExam &&
+                  onStartExam(defaultBaseExam, 'fixed', quickSetIds)
+                }
+              >
+                <Play size={15} />
+                Configure &amp; Start ({quickSummary.totalWords} Qs)
+              </button>
+            </div>
+          </div>
+
           <div>
-            <h2 style={{ margin: 0, fontSize: 19, fontWeight: 700 }}>
-              Available Examinations
-            </h2>
-            <p className="text-muted" style={{ margin: '4px 0 0', fontSize: 13.5 }}>
-              Review each exam&apos;s active marking &amp; negative marking rules before starting.
-            </p>
+            <div className="row-between" style={{ marginBottom: 8 }}>
+              <span className="field-label">
+                Merge Sets (Click sets to combine: e.g. 1–10 + 11–20)
+              </span>
+              <div className="row-gap">
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  onClick={() =>
+                    setQuickSetIds(FIXED_10_WORD_SETS.map((s) => s.id))
+                  }
+                >
+                  All 34 Sets
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-sm"
+                  onClick={() => setQuickSetIds([FIXED_10_WORD_SETS[0].id])}
+                >
+                  Reset (1–10)
+                </button>
+              </div>
+            </div>
+            <div className="set-chips-grid">
+              {FIXED_10_WORD_SETS.map((s) => {
+                const active = quickSetIds.includes(s.id);
+                return (
+                  <button
+                    key={s.id}
+                    type="button"
+                    className={`set-chip ${active ? 'selected' : ''}`}
+                    onClick={() => toggleQuickSet(s.id)}
+                    title={`${s.label}: ${s.firstWord} → ${s.lastWord}`}
+                  >
+                    <span className="mono" style={{ fontWeight: 700 }}>
+                      {s.shortLabel}
+                    </span>
+                    <span className="set-chip-sub">Set {s.setNumber}</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
-        </div>
-
-        {publishedExams.length === 0 ? (
-          <div className="card">
-            <p style={{ margin: 0 }} className="text-muted">
-              No published examinations available. Go to the Admin Panel to publish an exam.
-            </p>
-          </div>
-        ) : (
-          <div className="exams-grid">
-            {publishedExams.map((exam) => {
-              const cfg = exam.markingConfig;
-              const attemptsForExam = results.filter((r) => r.examId === exam.id);
-              return (
-                <div key={exam.id} className="exam-card">
-                  <div className="stack" style={{ gap: 12 }}>
-                    <div className="row-between" style={{ alignItems: 'flex-start' }}>
-                      <span className="pill pill-primary">
-                        +{formatScore(cfg.correctMarks)} /{' '}
-                        {cfg.enableNegativeMarking
-                          ? `-${formatScore(cfg.negativeMarks)}`
-                          : '0.00'}
-                      </span>
-                      {cfg.enableNegativeMarking ? (
-                        <span className="pill pill-danger">Negative Marking On</span>
-                      ) : (
-                        <span className="pill pill-success">No Negative Marking</span>
-                      )}
-                    </div>
-
-                    <div>
-                      <h3 className="exam-card-title">{exam.title}</h3>
-                      <p className="exam-card-sub">{exam.subtitle}</p>
-                    </div>
-
-                    <div className="pill-row">
-                      <span className="pill">
-                        <BookOpen size={13} />
-                        {exam.questions.length} Questions
-                      </span>
-                      <span className="pill">
-                        <Clock size={13} />
-                        {exam.durationMinutes} min
-                      </span>
-                      {attemptsForExam.length > 0 && (
-                        <span className="pill">
-                          <Award size={13} />
-                          {attemptsForExam.length} attempt(s)
-                        </span>
-                      )}
-                    </div>
-
-                    <MarkingSummaryStrip
-                      config={cfg}
-                      questionCount={exam.questions.length}
-                    />
-                  </div>
-
-                  <div className="exam-card-actions">
-                    <button
-                      className="btn btn-primary"
-                      disabled={exam.questions.length === 0}
-                      onClick={() => onStartExam(exam)}
-                    >
-                      <Play size={15} />
-                      Configure &amp; Start
-                    </button>
-                    {onEditExam && (
-                      <button
-                        className="btn"
-                        title="Edit exam marking rules & questions"
-                        onClick={() => onEditExam(exam.id)}
-                      >
-                        <Sliders size={15} />
-                        Edit Exam
-                      </button>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        )}
-      </section>
+        </section>
+      )}
 
       {/* Recent Results Preview */}
       {results.length > 0 && (
@@ -230,9 +254,8 @@ export default function DashboardView({
               <thead>
                 <tr>
                   <th>Examination</th>
-                  <th>Marking Snapshot</th>
-                  <th>C / W / U</th>
-                  <th>Final Score</th>
+                  <th>Date</th>
+                  <th>Score</th>
                   <th>Percentage</th>
                   <th>Status</th>
                   <th></th>
@@ -242,22 +265,10 @@ export default function DashboardView({
                 {results.slice(0, 5).map((r) => (
                   <tr key={r.id}>
                     <td>
-                      <strong>{r.examTitle}</strong>
-                      <div style={{ fontSize: 12 }} className="text-muted">
-                        {new Date(r.submittedAt).toLocaleString()}
-                      </div>
+                      <strong>{formatSetNameOnly(r.examTitle)}</strong>
                     </td>
-                    <td className="mono" style={{ fontSize: 12.5 }}>
-                      +{formatScore(r.markingSnapshot.correctMarks)} /{' '}
-                      {r.markingSnapshot.enableNegativeMarking
-                        ? `-${formatScore(r.markingSnapshot.negativeMarks)}`
-                        : '0.00'}{' '}
-                      / {formatScore(r.markingSnapshot.unansweredMarks)}
-                    </td>
-                    <td className="mono">
-                      <span className="text-success">{r.correctAnswers}</span> /{' '}
-                      <span className="text-danger">{r.wrongAnswers}</span> /{' '}
-                      <span>{r.unansweredQuestions}</span>
+                    <td className="mono text-muted" style={{ fontSize: 13 }}>
+                      {new Date(r.submittedAt).toLocaleDateString()}
                     </td>
                     <td
                       className={`mono ${r.finalScore < 0 ? 'text-danger' : ''}`}

@@ -1,3 +1,5 @@
+import { computeExpiresAt } from './leaderboard';
+
 /**
  * Dynamic Marking & Negative Marking Calculation Engine.
  *
@@ -331,7 +333,12 @@ export function computeScoreFromCounts({
  * Evaluates a full exam submission against an exam and user's answers map,
  * freezing an immutable markingSnapshot with the result.
  */
-export function evaluateExamAttempt({ exam, answers = {}, timeSpentSeconds = 0 }) {
+export function evaluateExamAttempt({
+  exam,
+  answers = {},
+  timeSpentSeconds = 0,
+  candidateName = 'Anonymous Candidate',
+}) {
   const questions = exam.questions || [];
   const markingSnapshot = createMarkingSnapshot(exam.markingConfig, questions.length);
 
@@ -389,12 +396,29 @@ export function evaluateExamAttempt({ exam, answers = {}, timeSpentSeconds = 0 }
     markingConfig: markingSnapshot,
   });
 
+  const submittedAt = new Date().toISOString();
+  const expiresAt = computeExpiresAt(submittedAt);
+  const examCategory = exam.examCategory === 'custom' ? 'custom' : 'fixed';
+  const wordRange = exam.selectedWordRange || null;
+  const wordRangeLabel =
+    exam.wordRangeLabel ||
+    (wordRange
+      ? `Words #${wordRange.startWord}–#${wordRange.endWord}${wordRange.repeatMode ? ' (Repeat)' : ''}`
+      : `${questions.length} Questions`);
+
   return {
     id: `attempt-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
     examId: exam.id,
+    baseExamId: exam.baseExamId || exam.id,
+    baseExamTitle: exam.baseExamTitle || exam.title,
     examTitle: exam.title,
     examSubtitle: exam.subtitle || '',
-    submittedAt: new Date().toISOString(),
+    candidateName: String(candidateName || 'Anonymous Candidate').trim() || 'Anonymous Candidate',
+    examCategory,
+    selectedWordRange: wordRange,
+    wordRangeLabel,
+    submittedAt,
+    expiresAt,
     timeSpentSeconds,
     markingSnapshot,
     ...summary,
