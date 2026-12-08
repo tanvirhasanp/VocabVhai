@@ -36,9 +36,9 @@ export default function HistoryView({
         </div>
 
         <div className="row-gap">
-          <span className="pill pill-success">
+          {/* <span className="pill pill-success">
             <span className="live-dot" /> Live Firestore
-          </span>
+          </span> */}
           {firebaseStatus?.configured && (
             <button
               className="btn btn-primary btn-sm"

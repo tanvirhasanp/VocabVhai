@@ -76,9 +76,9 @@ export default function LeaderboardView({
         </div>
 
         <div className="row-gap">
-          <span className="pill pill-success">
+          {/* <span className="pill pill-success">
             <span className="live-dot" /> Live Firestore
-          </span>
+          </span> */}
           {firebaseStatus.configured && (
             <button
               type="button"

@@ -102,9 +102,9 @@ export default function ResultView({ result, onBack, onRetake }) {
           >
             {formatPercentage(result.percentage)}
           </div>
-          <div className="text-muted" style={{ fontSize: 12.5, marginTop: 6 }}>
+          {/* <div className="text-muted" style={{ fontSize: 12.5, marginTop: 6 }}>
             Formula: (Final Score ÷ Maximum Possible Marks) × 100
-          </div>
+          </div> */}
         </div>
 
         <div>
@@ -281,13 +281,12 @@ export default function ResultView({ result, onBack, onRetake }) {
                       <span className="pill mono">Word #{q.docNo}</span>
                     )}
                     <span
-                      className={`pill mono ${
-                        q.marksAwarded > 0
-                          ? 'pill-success'
-                          : q.marksAwarded < 0
-                            ? 'pill-danger'
-                            : ''
-                      }`}
+                      className={`pill mono ${q.marksAwarded > 0
+                        ? 'pill-success'
+                        : q.marksAwarded < 0
+                          ? 'pill-danger'
+                          : ''
+                        }`}
                     >
                       {formatSignedScore(q.marksAwarded)} marks
                     </span>
@@ -324,9 +323,8 @@ export default function ResultView({ result, onBack, onRetake }) {
                     return (
                       <div
                         key={idx}
-                        className={`review-opt-card ${
-                          isCorrectOpt ? 'is-correct' : ''
-                        } ${isWrongSelected ? 'is-wrong' : ''}`}
+                        className={`review-opt-card ${isCorrectOpt ? 'is-correct' : ''
+                          } ${isWrongSelected ? 'is-wrong' : ''}`}
                       >
                         <div className="review-opt-top">
                           <div className="review-opt-en">

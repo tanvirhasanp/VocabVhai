@@ -1266,6 +1266,14 @@ textarea {
   .exam-card-actions .btn {
     width: 100%;
   }
+
+  .leaderboard-cat-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header > .row-gap .btn {
+    flex: 1;
+  }
 }
 
 @media (max-width: 480px) {
