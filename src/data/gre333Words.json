@@ -1,0 +1,2666 @@
+[
+  {
+    "id": 1,
+    "word": "Abate",
+    "pronunciation": "অ্যাবেইট",
+    "banglaMeaning": "কমে যাওয়া; হ্রাস পাওয়া",
+    "englishSynonym": "subside, or moderate",
+    "specialNotes": ""
+  },
+  {
+    "id": 2,
+    "word": "Aberrant",
+    "pronunciation": "অ্যাবেরান্ট",
+    "banglaMeaning": "অস্বাভাবিক; ব্যতিক্রমী",
+    "englishSynonym": "abnormal, or deviant",
+    "specialNotes": ""
+  },
+  {
+    "id": 3,
+    "word": "Abeyance",
+    "pronunciation": "অ্যাবেয়েন্স",
+    "banglaMeaning": "স্থগিত অবস্থা",
+    "englishSynonym": "suspended action",
+    "specialNotes": ""
+  },
+  {
+    "id": 4,
+    "word": "Abscond",
+    "pronunciation": "অ্যাবস্কন্ড",
+    "banglaMeaning": "গোপনে পালিয়ে যাওয়া",
+    "englishSynonym": "depart secretly and hide",
+    "specialNotes": ""
+  },
+  {
+    "id": 5,
+    "word": "Abstemious",
+    "pronunciation": "অ্যাবস্টিমিয়াস",
+    "banglaMeaning": "মিতাহারী; সংযমী",
+    "englishSynonym": "sparing in eating and drinking; temperate",
+    "specialNotes": ""
+  },
+  {
+    "id": 6,
+    "word": "Admonish",
+    "pronunciation": "অ্যাডমনিশ",
+    "banglaMeaning": "সতর্ক করা; তিরস্কার করা",
+    "englishSynonym": "warn; reprove",
+    "specialNotes": ""
+  },
+  {
+    "id": 7,
+    "word": "Adulterate",
+    "pronunciation": "অ্যাডালটারেট",
+    "banglaMeaning": "ভেজাল মেশানো",
+    "englishSynonym": "make impure by adding inferior or tainted substances",
+    "specialNotes": ""
+  },
+  {
+    "id": 8,
+    "word": "Aesthetic",
+    "pronunciation": "এসথেটিক",
+    "banglaMeaning": "নান্দনিক; সৌন্দর্যবিষয়ক",
+    "englishSynonym": "artistic; dealing with or capable of appreciating the beautiful",
+    "specialNotes": ""
+  },
+  {
+    "id": 9,
+    "word": "Aggregate",
+    "pronunciation": "অ্যাগ্রিগেট",
+    "banglaMeaning": "একত্র করা; সঞ্চয় করা",
+    "englishSynonym": "gather; accumulate",
+    "specialNotes": ""
+  },
+  {
+    "id": 10,
+    "word": "Alacrity",
+    "pronunciation": "অ্যালাক্রিটি",
+    "banglaMeaning": "আগ্রহ; উৎসাহপূর্ণ দ্রুততা",
+    "englishSynonym": "cheerful promptness; eagerness",
+    "specialNotes": ""
+  },
+  {
+    "id": 11,
+    "word": "Alleviate",
+    "pronunciation": "অ্যালিভিয়েট",
+    "banglaMeaning": "উপশম করা",
+    "englishSynonym": "relieve",
+    "specialNotes": ""
+  },
+  {
+    "id": 12,
+    "word": "Amalgamate",
+    "pronunciation": "অ্যাম্যালগামেট",
+    "banglaMeaning": "একত্রিত করা",
+    "englishSynonym": "combine; unite in one body",
+    "specialNotes": ""
+  },
+  {
+    "id": 13,
+    "word": "Ambiguous",
+    "pronunciation": "অ্যামবিগুয়াস",
+    "banglaMeaning": "অস্পষ্ট; দ্ব্যর্থক",
+    "englishSynonym": "unclear or doubtful in meaning",
+    "specialNotes": ""
+  },
+  {
+    "id": 14,
+    "word": "Ambivalence",
+    "pronunciation": "অ্যামবিভ্যালেন্স",
+    "banglaMeaning": "দ্বৈত অনুভূতি; মিশ্র মনোভাব",
+    "englishSynonym": "the state of having contradictory or conflicting emotional attitudes",
+    "specialNotes": ""
+  },
+  {
+    "id": 15,
+    "word": "Ameliorate",
+    "pronunciation": "অ্যামিলিওরেট",
+    "banglaMeaning": "উন্নত করা",
+    "englishSynonym": "improve",
+    "specialNotes": ""
+  },
+  {
+    "id": 16,
+    "word": "Anachronism",
+    "pronunciation": "অ্যানাক্রোনিজম",
+    "banglaMeaning": "সময়ের সাথে অসামঞ্জস্যপূর্ণ বিষয়",
+    "englishSynonym": "something or someone misplaced in time",
+    "specialNotes": ""
+  },
+  {
+    "id": 17,
+    "word": "Analogous",
+    "pronunciation": "অ্যানালোগাস",
+    "banglaMeaning": "সাদৃশ্যপূর্ণ",
+    "englishSynonym": "comparable",
+    "specialNotes": ""
+  },
+  {
+    "id": 18,
+    "word": "Anarchy",
+    "pronunciation": "অ্যানার্কি",
+    "banglaMeaning": "নৈরাজ্য",
+    "englishSynonym": "absence of governing body; state of disorder",
+    "specialNotes": ""
+  },
+  {
+    "id": 19,
+    "word": "Anomalous",
+    "pronunciation": "অ্যানোম্যালাস",
+    "banglaMeaning": "অস্বাভাবিক; অনিয়মিত",
+    "englishSynonym": "abnormal; irregular",
+    "specialNotes": ""
+  },
+  {
+    "id": 20,
+    "word": "Antipathy",
+    "pronunciation": "অ্যান্টিপ্যাথি",
+    "banglaMeaning": "তীব্র অপছন্দ; বিদ্বেষ",
+    "englishSynonym": "aversion; dislike",
+    "specialNotes": ""
+  },
+  {
+    "id": 21,
+    "word": "Apathy",
+    "pronunciation": "অ্যাপ্যাথি",
+    "banglaMeaning": "উদাসীনতা; অনাগ্রহ",
+    "englishSynonym": "lack of caring; indifference",
+    "specialNotes": ""
+  },
+  {
+    "id": 22,
+    "word": "Appease",
+    "pronunciation": "অ্যাপিজ",
+    "banglaMeaning": "শান্ত করা; প্রশমিত করা",
+    "englishSynonym": "pacify or soothe; relieve",
+    "specialNotes": ""
+  },
+  {
+    "id": 23,
+    "word": "Apprise",
+    "pronunciation": "অ্যাপ্রাইজ",
+    "banglaMeaning": "অবহিত করা",
+    "englishSynonym": "inform",
+    "specialNotes": ""
+  },
+  {
+    "id": 24,
+    "word": "Approbation",
+    "pronunciation": "অ্যাপ্রোবেশন",
+    "banglaMeaning": "অনুমোদন; প্রশংসা",
+    "englishSynonym": "approval",
+    "specialNotes": ""
+  },
+  {
+    "id": 25,
+    "word": "Appropriate (v.)",
+    "pronunciation": "অ্যাপ্রোপ্রিয়েট",
+    "banglaMeaning": "নিজের জন্য দখল করা",
+    "englishSynonym": "acquire; take possession of for one's own use",
+    "specialNotes": ""
+  },
+  {
+    "id": 26,
+    "word": "Arduous",
+    "pronunciation": "আরডুয়াস",
+    "banglaMeaning": "কঠিন; শ্রমসাধ্য",
+    "englishSynonym": "hard; strenuous",
+    "specialNotes": ""
+  },
+  {
+    "id": 27,
+    "word": "Artless",
+    "pronunciation": "আর্টলেস",
+    "banglaMeaning": "সরল; অকপট",
+    "englishSynonym": "without guile; open and honest",
+    "specialNotes": ""
+  },
+  {
+    "id": 28,
+    "word": "Ascetic",
+    "pronunciation": "অ্যাসেটিক",
+    "banglaMeaning": "ত্যাগী; সংযমী",
+    "englishSynonym": "practicing self-denial; austere",
+    "specialNotes": ""
+  },
+  {
+    "id": 29,
+    "word": "Assiduous",
+    "pronunciation": "অ্যাসিডুয়াস",
+    "banglaMeaning": "অধ্যবসায়ী; পরিশ্রমী",
+    "englishSynonym": "diligent",
+    "specialNotes": ""
+  },
+  {
+    "id": 30,
+    "word": "Assuage (v.)",
+    "pronunciation": "অ্যাসুয়েজ",
+    "banglaMeaning": "প্রশমিত করা; লাঘব করা",
+    "englishSynonym": "ease or lessen (pain); satisfy (hunger); soothe (anger)",
+    "specialNotes": ""
+  },
+  {
+    "id": 31,
+    "word": "Attenuate",
+    "pronunciation": "অ্যাটেনুয়েট",
+    "banglaMeaning": "পাতলা বা দুর্বল করা",
+    "englishSynonym": "make thinner",
+    "specialNotes": ""
+  },
+  {
+    "id": 32,
+    "word": "Audacious",
+    "pronunciation": "অডেশাস",
+    "banglaMeaning": "দুঃসাহসী; নির্ভীক",
+    "englishSynonym": "daring; bold",
+    "specialNotes": ""
+  },
+  {
+    "id": 33,
+    "word": "Austere",
+    "pronunciation": "অস্টিয়ার",
+    "banglaMeaning": "কঠোর; অনাড়ম্বর",
+    "englishSynonym": "forbiddingly stern; severely simple and unornamented",
+    "specialNotes": ""
+  },
+  {
+    "id": 34,
+    "word": "Autonomous",
+    "pronunciation": "অটোনোমাস",
+    "banglaMeaning": "স্বায়ত্তশাসিত; স্বাধীন",
+    "englishSynonym": "self-governing; independent",
+    "specialNotes": ""
+  },
+  {
+    "id": 35,
+    "word": "Aver",
+    "pronunciation": "অ্যাভার",
+    "banglaMeaning": "দৃঢ়ভাবে ঘোষণা করা",
+    "englishSynonym": "assert confidently or declare; as used in law, state formally as a fact",
+    "specialNotes": ""
+  },
+  {
+    "id": 36,
+    "word": "Banal",
+    "pronunciation": "ব্যানাল",
+    "banglaMeaning": "গতানুগতিক; একঘেয়ে",
+    "englishSynonym": "hackneyed; commonplace; trite; lacking originality",
+    "specialNotes": ""
+  },
+  {
+    "id": 37,
+    "word": "Belie",
+    "pronunciation": "বিলাই",
+    "banglaMeaning": "মিথ্যা প্রমাণ করা; ভুল ধারণা সৃষ্টি করা",
+    "englishSynonym": "contradict; give a false impression",
+    "specialNotes": ""
+  },
+  {
+    "id": 38,
+    "word": "Beneficent",
+    "pronunciation": "বেনিফিসেন্ট",
+    "banglaMeaning": "দয়ালু; উপকারী",
+    "englishSynonym": "kindly; doing good",
+    "specialNotes": ""
+  },
+  {
+    "id": 39,
+    "word": "Bolster",
+    "pronunciation": "বোলস্টার",
+    "banglaMeaning": "সমর্থন করা; শক্তিশালী করা",
+    "englishSynonym": "support; reinforce",
+    "specialNotes": ""
+  },
+  {
+    "id": 40,
+    "word": "Bombastic",
+    "pronunciation": "বোমব্যাস্টিক",
+    "banglaMeaning": "আড়ম্বরপূর্ণ ভাষা ব্যবহারকারী",
+    "englishSynonym": "pompous; using inflated language",
+    "specialNotes": ""
+  },
+  {
+    "id": 41,
+    "word": "Boorish",
+    "pronunciation": "বুরিশ",
+    "banglaMeaning": "রূঢ়; অভদ্র",
+    "englishSynonym": "rude; insensitive",
+    "specialNotes": ""
+  },
+  {
+    "id": 42,
+    "word": "Burgeon",
+    "pronunciation": "বার্জন",
+    "banglaMeaning": "দ্রুত বৃদ্ধি পাওয়া; বিকশিত হওয়া",
+    "englishSynonym": "grow forth; send out buds",
+    "specialNotes": ""
+  },
+  {
+    "id": 43,
+    "word": "Burnish",
+    "pronunciation": "বার্নিশ",
+    "banglaMeaning": "ঘষে চকচকে করা",
+    "englishSynonym": "make shiny by rubbing; polish",
+    "specialNotes": ""
+  },
+  {
+    "id": 44,
+    "word": "Buttress (v.)",
+    "pronunciation": "বাট্রেস",
+    "banglaMeaning": "সমর্থন করা",
+    "englishSynonym": "support; prop up",
+    "specialNotes": ""
+  },
+  {
+    "id": 45,
+    "word": "Capricious",
+    "pronunciation": "ক্যাপ্রিশাস",
+    "banglaMeaning": "খামখেয়ালি; অস্থির",
+    "englishSynonym": "unpredictable; fickle",
+    "specialNotes": ""
+  },
+  {
+    "id": 46,
+    "word": "Castigation",
+    "pronunciation": "ক্যাস্টিগেশন",
+    "banglaMeaning": "কঠোর সমালোচনা; শাস্তি",
+    "englishSynonym": "punishment; severe criticism",
+    "specialNotes": ""
+  },
+  {
+    "id": 47,
+    "word": "Catalyst",
+    "pronunciation": "ক্যাটালিস্ট",
+    "banglaMeaning": "অনুঘটক",
+    "englishSynonym": "agent that increases the pace of a chemical action",
+    "specialNotes": ""
+  },
+  {
+    "id": 48,
+    "word": "Caustic",
+    "pronunciation": "কস্টিক",
+    "banglaMeaning": "কটুভাষী; দাহক",
+    "englishSynonym": "burning; sarcastically biting",
+    "specialNotes": ""
+  },
+  {
+    "id": 49,
+    "word": "Chicanery",
+    "pronunciation": "শিকেইনারি",
+    "banglaMeaning": "ছলচাতুরি; প্রতারণা",
+    "englishSynonym": "trickery; deception",
+    "specialNotes": ""
+  },
+  {
+    "id": 50,
+    "word": "Coagulate",
+    "pronunciation": "কোঅ্যাগুলেট",
+    "banglaMeaning": "জমাট বাঁধা",
+    "englishSynonym": "thicken; congeal; clot",
+    "specialNotes": ""
+  },
+  {
+    "id": 51,
+    "word": "Coda",
+    "pronunciation": "কোডা",
+    "banglaMeaning": "সমাপ্তি অংশ",
+    "englishSynonym": "concluding section of a musical or literary composition; summarizes or concludes",
+    "specialNotes": ""
+  },
+  {
+    "id": 52,
+    "word": "Cogent",
+    "pronunciation": "কোজেন্ট",
+    "banglaMeaning": "যুক্তিসঙ্গত; বিশ্বাসযোগ্য",
+    "englishSynonym": "convincing",
+    "specialNotes": ""
+  },
+  {
+    "id": 53,
+    "word": "Commensurate (adj.)",
+    "pronunciation": "কমেনসুরেট",
+    "banglaMeaning": "সমানুপাতিক; সামঞ্জস্যপূর্ণ",
+    "englishSynonym": "corresponding in extent, degree, etc.; proportionate",
+    "specialNotes": ""
+  },
+  {
+    "id": 54,
+    "word": "Compendium",
+    "pronunciation": "কমপেন্ডিয়াম",
+    "banglaMeaning": "সংক্ষিপ্ত সারসংকলন",
+    "englishSynonym": "brief, comprehensive summary",
+    "specialNotes": ""
+  },
+  {
+    "id": 55,
+    "word": "Complaisant",
+    "pronunciation": "কমপ্লেইজ্যান্ট",
+    "banglaMeaning": "তোষামোদকারী; অতিরিক্ত ভদ্র",
+    "englishSynonym": "trying to please; overly polite; obliging",
+    "specialNotes": ""
+  },
+  {
+    "id": 56,
+    "word": "Compliant",
+    "pronunciation": "কমপ্লায়ান্ট",
+    "banglaMeaning": "বাধ্য; অনুগত",
+    "englishSynonym": "yielding; conforming to requirements",
+    "specialNotes": ""
+  },
+  {
+    "id": 57,
+    "word": "Conciliatory",
+    "pronunciation": "কনসিলিয়েটরি",
+    "banglaMeaning": "মীমাংসাকারী; শান্তিপূর্ণ",
+    "englishSynonym": "reconciling; soothing",
+    "specialNotes": ""
+  },
+  {
+    "id": 58,
+    "word": "Condone",
+    "pronunciation": "কনডোন",
+    "banglaMeaning": "ক্ষমা করা; উপেক্ষা করা",
+    "englishSynonym": "overlook; forgive; give tacit approval; excuse",
+    "specialNotes": ""
+  },
+  {
+    "id": 59,
+    "word": "Confound",
+    "pronunciation": "কনফাউন্ড",
+    "banglaMeaning": "বিভ্রান্ত করা",
+    "englishSynonym": "confuse; puzzle",
+    "specialNotes": ""
+  },
+  {
+    "id": 60,
+    "word": "Connoisseur",
+    "pronunciation": "কনোসিয়ার",
+    "banglaMeaning": "রসজ্ঞ; বিশেষজ্ঞ",
+    "englishSynonym": "person competent to act as a judge of art; a lover of art",
+    "specialNotes": ""
+  },
+  {
+    "id": 61,
+    "word": "Contention",
+    "pronunciation": "কনটেনশন",
+    "banglaMeaning": "দাবি; মতবাদ",
+    "englishSynonym": "claim; thesis",
+    "specialNotes": ""
+  },
+  {
+    "id": 62,
+    "word": "Contentious",
+    "pronunciation": "কনটেনশাস",
+    "banglaMeaning": "ঝগড়াটে; বিতর্কপ্রবণ",
+    "englishSynonym": "quarrelsome",
+    "specialNotes": ""
+  },
+  {
+    "id": 63,
+    "word": "Contrite",
+    "pronunciation": "কনট্রাইট",
+    "banglaMeaning": "অনুতপ্ত",
+    "englishSynonym": "penitent",
+    "specialNotes": ""
+  },
+  {
+    "id": 64,
+    "word": "Conundrum",
+    "pronunciation": "কনান্ড্রাম",
+    "banglaMeaning": "ধাঁধা; জটিল সমস্যা",
+    "englishSynonym": "riddle; difficult problem",
+    "specialNotes": ""
+  },
+  {
+    "id": 65,
+    "word": "Converge",
+    "pronunciation": "কনভার্জ",
+    "banglaMeaning": "মিলিত হওয়া",
+    "englishSynonym": "approach; tend to meet; come together",
+    "specialNotes": ""
+  },
+  {
+    "id": 66,
+    "word": "Convoluted",
+    "pronunciation": "কনভোলিউটেড",
+    "banglaMeaning": "জটিল; প্যাঁচালো",
+    "englishSynonym": "coiled around; involved; intricate",
+    "specialNotes": ""
+  },
+  {
+    "id": 67,
+    "word": "Craven",
+    "pronunciation": "ক্রেভেন",
+    "banglaMeaning": "ভীরু",
+    "englishSynonym": "cowardly",
+    "specialNotes": ""
+  },
+  {
+    "id": 68,
+    "word": "Daunt",
+    "pronunciation": "ডন্ট",
+    "banglaMeaning": "ভয় দেখানো; নিরুৎসাহিত করা",
+    "englishSynonym": "intimidate; frighten",
+    "specialNotes": ""
+  },
+  {
+    "id": 69,
+    "word": "Decorum",
+    "pronunciation": "ডেকোরাম",
+    "banglaMeaning": "শালীনতা; ভদ্রতা",
+    "englishSynonym": "propriety; orderliness and good taste in manners",
+    "specialNotes": ""
+  },
+  {
+    "id": 70,
+    "word": "Default",
+    "pronunciation": "ডিফল্ট",
+    "banglaMeaning": "দায়িত্ব পালনে ব্যর্থতা",
+    "englishSynonym": "failure to act",
+    "specialNotes": ""
+  },
+  {
+    "id": 71,
+    "word": "Deference",
+    "pronunciation": "ডেফারেন্স",
+    "banglaMeaning": "শ্রদ্ধা; সম্মান",
+    "englishSynonym": "courteous regard for another's wishes",
+    "specialNotes": ""
+  },
+  {
+    "id": 72,
+    "word": "Delineate",
+    "pronunciation": "ডিলিনিয়েট",
+    "banglaMeaning": "বর্ণনা করা; চিত্রিত করা",
+    "englishSynonym": "portray; depict; sketch",
+    "specialNotes": ""
+  },
+  {
+    "id": 73,
+    "word": "Denigrate",
+    "pronunciation": "ডেনিগ্রেট",
+    "banglaMeaning": "বদনাম করা; হেয় করা",
+    "englishSynonym": "blacken",
+    "specialNotes": ""
+  },
+  {
+    "id": 74,
+    "word": "Deride",
+    "pronunciation": "ডিরাইড",
+    "banglaMeaning": "উপহাস করা",
+    "englishSynonym": "ridicule; make fun of",
+    "specialNotes": ""
+  },
+  {
+    "id": 75,
+    "word": "Derivative",
+    "pronunciation": "ডেরিভেটিভ",
+    "banglaMeaning": "মৌলিক নয়; অনুকরণমূলক",
+    "englishSynonym": "unoriginal; obtained from another source",
+    "specialNotes": ""
+  },
+  {
+    "id": 76,
+    "word": "Desiccate",
+    "pronunciation": "ডেসিকেট",
+    "banglaMeaning": "শুকিয়ে ফেলা",
+    "englishSynonym": "dry up",
+    "specialNotes": ""
+  },
+  {
+    "id": 77,
+    "word": "Desultory",
+    "pronunciation": "ডেসাল্টরি",
+    "banglaMeaning": "এলোমেলো; উদ্দেশ্যহীন",
+    "englishSynonym": "aimless; haphazard; digressing at random",
+    "specialNotes": ""
+  },
+  {
+    "id": 78,
+    "word": "Deterrent",
+    "pronunciation": "ডিটারেন্ট",
+    "banglaMeaning": "নিরুৎসাহক; প্রতিবন্ধক",
+    "englishSynonym": "something that discourages; hindrance",
+    "specialNotes": ""
+  },
+  {
+    "id": 79,
+    "word": "Diatribe (n.)",
+    "pronunciation": "ডায়াট্রাইব",
+    "banglaMeaning": "তীব্র সমালোচনা",
+    "englishSynonym": "bitter scolding; invective",
+    "specialNotes": ""
+  },
+  {
+    "id": 80,
+    "word": "Dichotomy",
+    "pronunciation": "ডাইকটমি",
+    "banglaMeaning": "দ্বিভাগ; দ্বৈত বিভাজন",
+    "englishSynonym": "split; branching into two parts (especially contradictory ones)",
+    "specialNotes": ""
+  },
+  {
+    "id": 81,
+    "word": "Diffidence",
+    "pronunciation": "ডিফিডেন্স",
+    "banglaMeaning": "আত্মবিশ্বাসের অভাব; লজ্জাশীলতা",
+    "englishSynonym": "shyness",
+    "specialNotes": ""
+  },
+  {
+    "id": 82,
+    "word": "Diffuse (adj.)",
+    "pronunciation": "ডিফিউজ",
+    "banglaMeaning": "ছড়ানো; শব্দবহুল",
+    "englishSynonym": "wordy, rambling, spread out (like a gas)",
+    "specialNotes": ""
+  },
+  {
+    "id": 83,
+    "word": "Digression",
+    "pronunciation": "ডাইগ্রেশন",
+    "banglaMeaning": "প্রসঙ্গচ্যুতি",
+    "englishSynonym": "wandering away from the subject",
+    "specialNotes": ""
+  },
+  {
+    "id": 84,
+    "word": "Dirge",
+    "pronunciation": "ডার্জ",
+    "banglaMeaning": "শোকগাথা",
+    "englishSynonym": "lament with music",
+    "specialNotes": ""
+  },
+  {
+    "id": 85,
+    "word": "Disabuse",
+    "pronunciation": "ডিসঅ্যাবিউজ",
+    "banglaMeaning": "ভুল ধারণা দূর করা",
+    "englishSynonym": "correct a false impression; undeceive",
+    "specialNotes": ""
+  },
+  {
+    "id": 86,
+    "word": "Discerning",
+    "pronunciation": "ডিসার্নিং",
+    "banglaMeaning": "বিচক্ষণ; সূক্ষ্মদর্শী",
+    "englishSynonym": "mentally quick and observant; having insight",
+    "specialNotes": ""
+  },
+  {
+    "id": 87,
+    "word": "Discordant",
+    "pronunciation": "ডিসকর্ড্যান্ট",
+    "banglaMeaning": "অসামঞ্জস্যপূর্ণ; বিরোধপূর্ণ",
+    "englishSynonym": "not harmonious; conflicting",
+    "specialNotes": ""
+  },
+  {
+    "id": 88,
+    "word": "Discredit",
+    "pronunciation": "ডিসক্রেডিট",
+    "banglaMeaning": "বিশ্বাস নষ্ট করা; বদনাম করা",
+    "englishSynonym": "defame; destroy confidence in; disbelieve",
+    "specialNotes": ""
+  },
+  {
+    "id": 89,
+    "word": "Discrepancy",
+    "pronunciation": "ডিসক্রেপেন্সি",
+    "banglaMeaning": "অমিল; অসঙ্গতি",
+    "englishSynonym": "lack of consistency; difference",
+    "specialNotes": ""
+  },
+  {
+    "id": 90,
+    "word": "Discrete (adj.)",
+    "pronunciation": "ডিসক্রিট",
+    "banglaMeaning": "পৃথক; স্বতন্ত্র",
+    "englishSynonym": "separate; unconnected; consisting of distinct parts",
+    "specialNotes": ""
+  },
+  {
+    "id": 91,
+    "word": "Disingenuous",
+    "pronunciation": "ডিসইঞ্জেনুয়াস",
+    "banglaMeaning": "অকপট নয়; ভানপূর্ণ",
+    "englishSynonym": "lacking genuine candor; insincere",
+    "specialNotes": ""
+  },
+  {
+    "id": 92,
+    "word": "Disinterested",
+    "pronunciation": "ডিসইন্টারেস্টেড",
+    "banglaMeaning": "নিরপেক্ষ; পক্ষপাতহীন",
+    "englishSynonym": "unprejudiced",
+    "specialNotes": ""
+  },
+  {
+    "id": 93,
+    "word": "Disjointed",
+    "pronunciation": "ডিসজয়েন্টেড",
+    "banglaMeaning": "অসংলগ্ন; বিচ্ছিন্ন",
+    "englishSynonym": "lacking coherence; separated at the joints",
+    "specialNotes": ""
+  },
+  {
+    "id": 94,
+    "word": "Dismiss",
+    "pronunciation": "ডিসমিস",
+    "banglaMeaning": "প্রত্যাখ্যান করা; বিবেচনা থেকে বাদ দেওয়া",
+    "englishSynonym": "eliminate from consideration; reject",
+    "specialNotes": ""
+  },
+  {
+    "id": 95,
+    "word": "Disparage",
+    "pronunciation": "ডিসপ্যারেজ",
+    "banglaMeaning": "হেয় করা; ছোট করা",
+    "englishSynonym": "belittle",
+    "specialNotes": ""
+  },
+  {
+    "id": 96,
+    "word": "Disparate",
+    "pronunciation": "ডিসপ্যারেট",
+    "banglaMeaning": "সম্পূর্ণ ভিন্ন; অসংগত",
+    "englishSynonym": "basically different; unrelated",
+    "specialNotes": ""
+  },
+  {
+    "id": 97,
+    "word": "Dissemble (v.)",
+    "pronunciation": "ডিসেম্বল",
+    "banglaMeaning": "ভান করা; সত্য গোপন করা",
+    "englishSynonym": "disguise; pretend",
+    "specialNotes": ""
+  },
+  {
+    "id": 98,
+    "word": "Disseminate",
+    "pronunciation": "ডিসেমিনেট",
+    "banglaMeaning": "ছড়িয়ে দেওয়া; প্রচার করা",
+    "englishSynonym": "distribute; spread; scatter (like seeds)",
+    "specialNotes": ""
+  },
+  {
+    "id": 99,
+    "word": "Dissolution",
+    "pronunciation": "ডিসোলিউশন",
+    "banglaMeaning": "বিলুপ্তি; নৈতিক অবক্ষয়",
+    "englishSynonym": "disintegration; looseness in morals",
+    "specialNotes": ""
+  },
+  {
+    "id": 100,
+    "word": "Dissonance",
+    "pronunciation": "ডিসোন্যান্স",
+    "banglaMeaning": "অসামঞ্জস্য; বেসুরো ভাব",
+    "englishSynonym": "discord; opposite of harmony",
+    "specialNotes": ""
+  },
+  {
+    "id": 101,
+    "word": "Distend",
+    "pronunciation": "ডিসটেন্ড",
+    "banglaMeaning": "ফুলে ওঠা; প্রসারিত হওয়া",
+    "englishSynonym": "expand; swell out",
+    "specialNotes": ""
+  },
+  {
+    "id": 102,
+    "word": "Distill",
+    "pronunciation": "ডিস্টিল",
+    "banglaMeaning": "পরিশোধন করা; বিশুদ্ধ করা",
+    "englishSynonym": "purify; refine; concentrate",
+    "specialNotes": ""
+  },
+  {
+    "id": 103,
+    "word": "Diverge",
+    "pronunciation": "ডাইভার্জ",
+    "banglaMeaning": "ভিন্ন দিকে চলে যাওয়া",
+    "englishSynonym": "vary; go in different directions from the same point",
+    "specialNotes": ""
+  },
+  {
+    "id": 104,
+    "word": "Divest",
+    "pronunciation": "ডাইভেস্ট",
+    "banglaMeaning": "বঞ্চিত করা; সরিয়ে নেওয়া",
+    "englishSynonym": "strip; deprive",
+    "specialNotes": ""
+  },
+  {
+    "id": 105,
+    "word": "Document",
+    "pronunciation": "ডকুমেন্ট",
+    "banglaMeaning": "লিখিত প্রমাণ প্রদান করা",
+    "englishSynonym": "provide written evidence",
+    "specialNotes": ""
+  },
+  {
+    "id": 106,
+    "word": "Dogmatic",
+    "pronunciation": "ডগম্যাটিক",
+    "banglaMeaning": "গোঁড়া মতবাদে বিশ্বাসী",
+    "englishSynonym": "opinionated; arbitrary; doctrinal",
+    "specialNotes": ""
+  },
+  {
+    "id": 107,
+    "word": "Dormant",
+    "pronunciation": "ডরম্যান্ট",
+    "banglaMeaning": "সুপ্ত; নিষ্ক্রিয়",
+    "englishSynonym": "sleeping; lethargic; latent",
+    "specialNotes": ""
+  },
+  {
+    "id": 108,
+    "word": "Dupe",
+    "pronunciation": "ডুপ",
+    "banglaMeaning": "সহজে প্রতারিত ব্যক্তি",
+    "englishSynonym": "someone easily fooled",
+    "specialNotes": ""
+  },
+  {
+    "id": 109,
+    "word": "Ebullient",
+    "pronunciation": "এবুলিয়েন্ট",
+    "banglaMeaning": "অত্যন্ত উৎসাহী; উচ্ছ্বসিত",
+    "englishSynonym": "showing excitement; overflowing with enthusiasm",
+    "specialNotes": ""
+  },
+  {
+    "id": 110,
+    "word": "Eclectic",
+    "pronunciation": "ইকলেক্টিক",
+    "banglaMeaning": "বিভিন্ন উৎস থেকে বেছে নেওয়া",
+    "englishSynonym": "selective; composed of elements drawn from disparate sources",
+    "specialNotes": ""
+  },
+  {
+    "id": 111,
+    "word": "Efficacy",
+    "pronunciation": "এফিকেসি",
+    "banglaMeaning": "কার্যকারিতা",
+    "englishSynonym": "power to produce desired effect",
+    "specialNotes": ""
+  },
+  {
+    "id": 112,
+    "word": "Effrontery",
+    "pronunciation": "এফ্রন্টারি",
+    "banglaMeaning": "নির্লজ্জ সাহস; ধৃষ্টতা",
+    "englishSynonym": "impudence; shameless boldness; sheer nerve; presumptuousness",
+    "specialNotes": ""
+  },
+  {
+    "id": 113,
+    "word": "Elegy",
+    "pronunciation": "এলেজি",
+    "banglaMeaning": "শোকগাথা",
+    "englishSynonym": "poem or song expressing lamentation",
+    "specialNotes": ""
+  },
+  {
+    "id": 114,
+    "word": "Elicit",
+    "pronunciation": "ইলিসিট",
+    "banglaMeaning": "বের করে আনা",
+    "englishSynonym": "draw out by discussion",
+    "specialNotes": ""
+  },
+  {
+    "id": 115,
+    "word": "Embellish",
+    "pronunciation": "এমবেলিশ",
+    "banglaMeaning": "অলংকৃত করা; বাড়িয়ে বলা",
+    "englishSynonym": "adorn; ornament; enhance, as a story",
+    "specialNotes": ""
+  },
+  {
+    "id": 116,
+    "word": "Empirical",
+    "pronunciation": "এমপিরিক্যাল",
+    "banglaMeaning": "অভিজ্ঞতাভিত্তিক",
+    "englishSynonym": "based on experience",
+    "specialNotes": ""
+  },
+  {
+    "id": 117,
+    "word": "Emulate",
+    "pronunciation": "এমুলেট",
+    "banglaMeaning": "অনুকরণ করা; অনুসরণ করা",
+    "englishSynonym": "imitate; rival",
+    "specialNotes": ""
+  },
+  {
+    "id": 118,
+    "word": "Endemic",
+    "pronunciation": "এন্ডেমিক",
+    "banglaMeaning": "কোনো নির্দিষ্ট এলাকায় প্রচলিত",
+    "englishSynonym": "prevailing among a specific group of people or in a specific area or country",
+    "specialNotes": ""
+  },
+  {
+    "id": 119,
+    "word": "Enervate",
+    "pronunciation": "এনারভেট",
+    "banglaMeaning": "দুর্বল করে দেওয়া",
+    "englishSynonym": "weaken",
+    "specialNotes": ""
+  },
+  {
+    "id": 120,
+    "word": "Engender",
+    "pronunciation": "এনজেন্ডার",
+    "banglaMeaning": "সৃষ্টি করা",
+    "englishSynonym": "cause; produce",
+    "specialNotes": ""
+  },
+  {
+    "id": 121,
+    "word": "Enhance",
+    "pronunciation": "এনহ্যান্স",
+    "banglaMeaning": "উন্নত করা; বৃদ্ধি করা",
+    "englishSynonym": "increase; improve",
+    "specialNotes": ""
+  },
+  {
+    "id": 122,
+    "word": "Ephemeral",
+    "pronunciation": "ইফেমেরাল",
+    "banglaMeaning": "ক্ষণস্থায়ী",
+    "englishSynonym": "short-lived; fleeting",
+    "specialNotes": ""
+  },
+  {
+    "id": 123,
+    "word": "Equanimity",
+    "pronunciation": "ইকুয়ানিমিটি",
+    "banglaMeaning": "মানসিক স্থিরতা",
+    "englishSynonym": "calmness of temperament; composure",
+    "specialNotes": ""
+  },
+  {
+    "id": 124,
+    "word": "Equivocate",
+    "pronunciation": "ইকুইভোকেট",
+    "banglaMeaning": "সত্য গোপন করতে অস্পষ্টভাবে বলা",
+    "englishSynonym": "lie; mislead; attempt to conceal the truth",
+    "specialNotes": ""
+  },
+  {
+    "id": 125,
+    "word": "Erudite",
+    "pronunciation": "এরুডাইট",
+    "banglaMeaning": "পাণ্ডিত্যপূর্ণ",
+    "englishSynonym": "learned; scholarly",
+    "specialNotes": ""
+  },
+  {
+    "id": 126,
+    "word": "Esoteric",
+    "pronunciation": "এসোটেরিক",
+    "banglaMeaning": "দুর্বোধ্য; বিশেষজ্ঞদের জন্য",
+    "englishSynonym": "hard to understand; known only to the chosen few",
+    "specialNotes": ""
+  },
+  {
+    "id": 127,
+    "word": "Eulogy",
+    "pronunciation": "ইউলজি",
+    "banglaMeaning": "প্রশংসাবাক্য; স্মৃতিচারণ",
+    "englishSynonym": "expression of praise, often on the occasion of someone's death",
+    "specialNotes": ""
+  },
+  {
+    "id": 128,
+    "word": "Euphemism",
+    "pronunciation": "ইউফেমিজম",
+    "banglaMeaning": "শালীন বিকল্প শব্দ",
+    "englishSynonym": "mild expression in place of an unpleasant one",
+    "specialNotes": ""
+  },
+  {
+    "id": 129,
+    "word": "Exacerbate",
+    "pronunciation": "এক্সাসারবেট",
+    "banglaMeaning": "আরও খারাপ করা",
+    "englishSynonym": "worsen; embitter",
+    "specialNotes": ""
+  },
+  {
+    "id": 130,
+    "word": "Exculpate",
+    "pronunciation": "এক্সকালপেট",
+    "banglaMeaning": "দোষমুক্ত করা",
+    "englishSynonym": "clear from blame",
+    "specialNotes": ""
+  },
+  {
+    "id": 131,
+    "word": "Exigency",
+    "pronunciation": "এক্সিজেন্সি",
+    "banglaMeaning": "জরুরি অবস্থা",
+    "englishSynonym": "urgent situation; pressing needs or demands; state of requiring immediate attention",
+    "specialNotes": ""
+  },
+  {
+    "id": 132,
+    "word": "Extrapolation",
+    "pronunciation": "এক্সট্রাপোলেশন",
+    "banglaMeaning": "অনুমানভিত্তিক সম্প্রসারণ",
+    "englishSynonym": "projection; conjecture",
+    "specialNotes": ""
+  },
+  {
+    "id": 133,
+    "word": "Facetious",
+    "pronunciation": "ফ্যাসিশাস",
+    "banglaMeaning": "ঠাট্টাপূর্ণ",
+    "englishSynonym": "joking (often inappropriately); humorous",
+    "specialNotes": ""
+  },
+  {
+    "id": 134,
+    "word": "Facilitate",
+    "pronunciation": "ফ্যাসিলিটেট",
+    "banglaMeaning": "সহজ করা",
+    "englishSynonym": "help bring about; make less difficult",
+    "specialNotes": ""
+  },
+  {
+    "id": 135,
+    "word": "Fallacious",
+    "pronunciation": "ফ্যালেশাস",
+    "banglaMeaning": "ভ্রান্ত; বিভ্রান্তিকর",
+    "englishSynonym": "false; misleading",
+    "specialNotes": ""
+  },
+  {
+    "id": 136,
+    "word": "Fatuous",
+    "pronunciation": "ফ্যাচুয়াস",
+    "banglaMeaning": "নির্বোধ; বোকাসোকা",
+    "englishSynonym": "brainless; inane; foolish, yet smug",
+    "specialNotes": ""
+  },
+  {
+    "id": 137,
+    "word": "Fawning",
+    "pronunciation": "ফনিং",
+    "banglaMeaning": "তোষামোদকারী",
+    "englishSynonym": "trying to please by behaving obsequiously, flattering, or cringing",
+    "specialNotes": ""
+  },
+  {
+    "id": 138,
+    "word": "Felicitous",
+    "pronunciation": "ফেলিসিটাস",
+    "banglaMeaning": "যথাযথ; সুন্দরভাবে প্রকাশিত",
+    "englishSynonym": "apt; suitably expressed; well chosen",
+    "specialNotes": ""
+  },
+  {
+    "id": 139,
+    "word": "Fervor",
+    "pronunciation": "ফার্ভার",
+    "banglaMeaning": "প্রবল উৎসাহ",
+    "englishSynonym": "glowing ardor; intensity of feeling",
+    "specialNotes": ""
+  },
+  {
+    "id": 140,
+    "word": "Flag",
+    "pronunciation": "ফ্ল্যাগ",
+    "banglaMeaning": "দুর্বল হয়ে পড়া",
+    "englishSynonym": "droop; grow feeble",
+    "specialNotes": ""
+  },
+  {
+    "id": 141,
+    "word": "Fledgling",
+    "pronunciation": "ফ্লেজলিং",
+    "banglaMeaning": "নবীন; অনভিজ্ঞ",
+    "englishSynonym": "inexperienced",
+    "specialNotes": ""
+  },
+  {
+    "id": 142,
+    "word": "Flout",
+    "pronunciation": "ফ্লাউট",
+    "banglaMeaning": "অবজ্ঞা করা; অমান্য করা",
+    "englishSynonym": "reject; mock; show contempt for",
+    "specialNotes": ""
+  },
+  {
+    "id": 143,
+    "word": "Foment",
+    "pronunciation": "ফোমেন্ট",
+    "banglaMeaning": "উসকে দেওয়া",
+    "englishSynonym": "stir up; instigate",
+    "specialNotes": ""
+  },
+  {
+    "id": 144,
+    "word": "Forestall",
+    "pronunciation": "ফরেস্টল",
+    "banglaMeaning": "আগেই প্রতিরোধ করা",
+    "englishSynonym": "prevent by taking action in advance",
+    "specialNotes": ""
+  },
+  {
+    "id": 145,
+    "word": "Frugality",
+    "pronunciation": "ফ্রুগ্যালিটি",
+    "banglaMeaning": "মিতব্যয়িতা",
+    "englishSynonym": "thrift; economy",
+    "specialNotes": ""
+  },
+  {
+    "id": 146,
+    "word": "Futile",
+    "pronunciation": "ফিউটাইল",
+    "banglaMeaning": "নিষ্ফল; বৃথা",
+    "englishSynonym": "useless; hopeless; ineffectual",
+    "specialNotes": ""
+  },
+  {
+    "id": 147,
+    "word": "Gainsay",
+    "pronunciation": "গেইনসে",
+    "banglaMeaning": "অস্বীকার করা",
+    "englishSynonym": "deny",
+    "specialNotes": ""
+  },
+  {
+    "id": 148,
+    "word": "Garrulous",
+    "pronunciation": "গ্যারুলাস",
+    "banglaMeaning": "অতিরিক্ত বাচাল",
+    "englishSynonym": "loquacious; talkative; wordy",
+    "specialNotes": ""
+  },
+  {
+    "id": 149,
+    "word": "Goad",
+    "pronunciation": "গৌড",
+    "banglaMeaning": "প্ররোচিত করা",
+    "englishSynonym": "urge on",
+    "specialNotes": ""
+  },
+  {
+    "id": 150,
+    "word": "Gouge",
+    "pronunciation": "গাউজ",
+    "banglaMeaning": "অতিরিক্ত মূল্য নেওয়া",
+    "englishSynonym": "overcharge",
+    "specialNotes": ""
+  },
+  {
+    "id": 151,
+    "word": "Grandiloquent",
+    "pronunciation": "গ্র্যান্ডিলোকুয়েন্ট",
+    "banglaMeaning": "আড়ম্বরপূর্ণ ভাষা ব্যবহারকারী",
+    "englishSynonym": "pompous; bombastic; using high-sounding language",
+    "specialNotes": ""
+  },
+  {
+    "id": 152,
+    "word": "Gregarious",
+    "pronunciation": "গ্রেগেরিয়াস",
+    "banglaMeaning": "মিশুক; সামাজিক",
+    "englishSynonym": "sociable",
+    "specialNotes": ""
+  },
+  {
+    "id": 153,
+    "word": "Guileless",
+    "pronunciation": "গাইললেস",
+    "banglaMeaning": "প্রতারণাহীন; সরল",
+    "englishSynonym": "without deceit",
+    "specialNotes": ""
+  },
+  {
+    "id": 154,
+    "word": "Gullible",
+    "pronunciation": "গালিবল",
+    "banglaMeaning": "সহজে বিশ্বাসপ্রবণ; সহজে প্রতারিত হয় এমন",
+    "englishSynonym": "easily deceived",
+    "specialNotes": ""
+  },
+  {
+    "id": 155,
+    "word": "Harangue",
+    "pronunciation": "হার্যাং",
+    "banglaMeaning": "দীর্ঘ আবেগপূর্ণ বক্তৃতা",
+    "englishSynonym": "long, passionate, and vehement speech",
+    "specialNotes": ""
+  },
+  {
+    "id": 156,
+    "word": "Homogeneous",
+    "pronunciation": "হোমোজিনিয়াস",
+    "banglaMeaning": "সমজাতীয়",
+    "englishSynonym": "of the same kind",
+    "specialNotes": ""
+  },
+  {
+    "id": 157,
+    "word": "Hyperbole",
+    "pronunciation": "হাইপারবলি",
+    "banglaMeaning": "অতিরঞ্জন",
+    "englishSynonym": "exaggeration; overstatement",
+    "specialNotes": ""
+  },
+  {
+    "id": 158,
+    "word": "Iconoclastic",
+    "pronunciation": "আইকনোক্লাস্টিক",
+    "banglaMeaning": "প্রচলিত বিশ্বাস বা প্রথার বিরোধী",
+    "englishSynonym": "attacking cherished traditions",
+    "specialNotes": ""
+  },
+  {
+    "id": 159,
+    "word": "Idolatry",
+    "pronunciation": "আইডলাট্রি",
+    "banglaMeaning": "মূর্তিপূজা; অতি ভক্তি",
+    "englishSynonym": "worship of idols; excessive admiration",
+    "specialNotes": ""
+  },
+  {
+    "id": 160,
+    "word": "Immutable",
+    "pronunciation": "ইমিউটেবল",
+    "banglaMeaning": "অপরিবর্তনীয়",
+    "englishSynonym": "unchangeable",
+    "specialNotes": ""
+  },
+  {
+    "id": 161,
+    "word": "Impair",
+    "pronunciation": "ইমপেয়ার",
+    "banglaMeaning": "ক্ষতি করা; দুর্বল করা",
+    "englishSynonym": "injure; hurt",
+    "specialNotes": ""
+  },
+  {
+    "id": 162,
+    "word": "Impassive",
+    "pronunciation": "ইমপ্যাসিভ",
+    "banglaMeaning": "অনুভূতিহীন; নির্বিকার",
+    "englishSynonym": "without feeling; imperturbable; stoical",
+    "specialNotes": ""
+  },
+  {
+    "id": 163,
+    "word": "Impede",
+    "pronunciation": "ইমপিড",
+    "banglaMeaning": "বাধা দেওয়া",
+    "englishSynonym": "hinder; block",
+    "specialNotes": ""
+  },
+  {
+    "id": 164,
+    "word": "Impermeable",
+    "pronunciation": "ইমপারমিয়েবল",
+    "banglaMeaning": "অপ্রবেশ্য",
+    "englishSynonym": "impervious; not permitting passage through its substance",
+    "specialNotes": ""
+  },
+  {
+    "id": 165,
+    "word": "Imperturbable",
+    "pronunciation": "ইমপারটার্বেবল",
+    "banglaMeaning": "শান্ত; অবিচল",
+    "englishSynonym": "calm; placid",
+    "specialNotes": ""
+  },
+  {
+    "id": 166,
+    "word": "Impervious",
+    "pronunciation": "ইমপারভিয়াস",
+    "banglaMeaning": "অভেদ্য; প্রভাবিত হয় না এমন",
+    "englishSynonym": "impenetrable; incapable of being damaged or distressed",
+    "specialNotes": ""
+  },
+  {
+    "id": 167,
+    "word": "Implacable",
+    "pronunciation": "ইমপ্ল্যাকেবল",
+    "banglaMeaning": "আপসহীন; শান্ত করা যায় না এমন",
+    "englishSynonym": "incapable of being pacified",
+    "specialNotes": ""
+  },
+  {
+    "id": 168,
+    "word": "Implicit",
+    "pronunciation": "ইমপ্লিসিট",
+    "banglaMeaning": "অন্তর্নিহিত; পরোক্ষ",
+    "englishSynonym": "understood but not stated",
+    "specialNotes": ""
+  },
+  {
+    "id": 169,
+    "word": "Implode",
+    "pronunciation": "ইমপ্লোড",
+    "banglaMeaning": "ভেতরের দিকে বিস্ফোরিত হওয়া",
+    "englishSynonym": "burst inward",
+    "specialNotes": ""
+  },
+  {
+    "id": 170,
+    "word": "Inadvertently",
+    "pronunciation": "ইনঅ্যাডভার্টেন্টলি",
+    "banglaMeaning": "অনিচ্ছাকৃতভাবে; অসাবধানতাবশত",
+    "englishSynonym": "unintentionally; by oversight; carelessly",
+    "specialNotes": ""
+  },
+  {
+    "id": 171,
+    "word": "Inchoate (adj.)",
+    "pronunciation": "ইনকোয়েট",
+    "banglaMeaning": "প্রাথমিক; অপরিণত",
+    "englishSynonym": "recently begun; rudimentary; elementary",
+    "specialNotes": ""
+  },
+  {
+    "id": 172,
+    "word": "Incongruity",
+    "pronunciation": "ইনকনগ্রুইটি",
+    "banglaMeaning": "অসামঞ্জস্য",
+    "englishSynonym": "lack of harmony; absurdity",
+    "specialNotes": ""
+  },
+  {
+    "id": 173,
+    "word": "Inconsequential",
+    "pronunciation": "ইনকনসিকোয়েনশিয়াল",
+    "banglaMeaning": "তুচ্ছ; গুরুত্বহীন",
+    "englishSynonym": "insignificant; unimportant",
+    "specialNotes": ""
+  },
+  {
+    "id": 174,
+    "word": "Incorporate",
+    "pronunciation": "ইনকর্পোরেট",
+    "banglaMeaning": "অন্তর্ভুক্ত করা; একত্রিত করা",
+    "englishSynonym": "introduce something into a larger whole; combine; unite",
+    "specialNotes": ""
+  },
+  {
+    "id": 175,
+    "word": "Indeterminate",
+    "pronunciation": "ইনডিটারমিনেট",
+    "banglaMeaning": "অনির্দিষ্ট; অনিশ্চিত",
+    "englishSynonym": "uncertain; not clearly fixed; indefinite",
+    "specialNotes": ""
+  },
+  {
+    "id": 176,
+    "word": "Indigence",
+    "pronunciation": "ইন্ডিজেন্স",
+    "banglaMeaning": "দারিদ্র্য",
+    "englishSynonym": "poverty",
+    "specialNotes": ""
+  },
+  {
+    "id": 177,
+    "word": "Indolent",
+    "pronunciation": "ইনডোলেন্ট",
+    "banglaMeaning": "অলস",
+    "englishSynonym": "lazy",
+    "specialNotes": ""
+  },
+  {
+    "id": 178,
+    "word": "Inert",
+    "pronunciation": "ইনার্ট",
+    "banglaMeaning": "নিষ্ক্রিয়",
+    "englishSynonym": "inactive; lacking power to move",
+    "specialNotes": ""
+  },
+  {
+    "id": 179,
+    "word": "Ingenuous",
+    "pronunciation": "ইনজেনুয়াস",
+    "banglaMeaning": "সরল; নিষ্পাপ; বিশ্বাসপ্রবণ",
+    "englishSynonym": "naive and trusting; young; unsophisticated",
+    "specialNotes": ""
+  },
+  {
+    "id": 180,
+    "word": "Inherent",
+    "pronunciation": "ইনহেরেন্ট",
+    "banglaMeaning": "সহজাত; অন্তর্নিহিত",
+    "englishSynonym": "firmly established by nature or habit",
+    "specialNotes": ""
+  },
+  {
+    "id": 181,
+    "word": "Innocuous",
+    "pronunciation": "ইনোকুয়াস",
+    "banglaMeaning": "ক্ষতিকর নয়; নিরীহ",
+    "englishSynonym": "harmless",
+    "specialNotes": ""
+  },
+  {
+    "id": 182,
+    "word": "Insensible",
+    "pronunciation": "ইনসেনসিবল",
+    "banglaMeaning": "অচেতন; অনুভূতিহীন",
+    "englishSynonym": "unconscious; unresponsive",
+    "specialNotes": ""
+  },
+  {
+    "id": 183,
+    "word": "Insinuate",
+    "pronunciation": "ইনসিনুয়েট",
+    "banglaMeaning": "ইঙ্গিত করা; ধীরে ধীরে প্রবেশ করা",
+    "englishSynonym": "hint; imply; creep in",
+    "specialNotes": ""
+  },
+  {
+    "id": 184,
+    "word": "Insipid",
+    "pronunciation": "ইনসিপিড",
+    "banglaMeaning": "স্বাদহীন; নিরস",
+    "englishSynonym": "lacking in flavor; dull",
+    "specialNotes": ""
+  },
+  {
+    "id": 185,
+    "word": "Insularity",
+    "pronunciation": "ইনসুলারিটি",
+    "banglaMeaning": "সংকীর্ণমনা ভাব; বিচ্ছিন্নতা",
+    "englishSynonym": "narrow-mindedness; isolation",
+    "specialNotes": ""
+  },
+  {
+    "id": 186,
+    "word": "Intractable",
+    "pronunciation": "ইনট্র্যাক্টেবল",
+    "banglaMeaning": "একগুঁয়ে; নিয়ন্ত্রণ করা কঠিন",
+    "englishSynonym": "unruly; stubborn; unyielding",
+    "specialNotes": ""
+  },
+  {
+    "id": 187,
+    "word": "Intransigence (n.)",
+    "pronunciation": "ইনট্রান্সিজেন্স",
+    "banglaMeaning": "আপসহীনতা; একগুঁয়েমি",
+    "englishSynonym": "refusal of any compromise; stubbornness",
+    "specialNotes": ""
+  },
+  {
+    "id": 188,
+    "word": "Inundate",
+    "pronunciation": "ইনান্ডেট",
+    "banglaMeaning": "প্লাবিত করা; সয়লাব করা",
+    "englishSynonym": "overwhelm; flood; submerge",
+    "specialNotes": ""
+  },
+  {
+    "id": 189,
+    "word": "Inured (adj.)",
+    "pronunciation": "ইনইউর্ড",
+    "banglaMeaning": "অভ্যস্ত; কঠিন হয়ে যাওয়া",
+    "englishSynonym": "accustomed; hardened",
+    "specialNotes": ""
+  },
+  {
+    "id": 190,
+    "word": "Invective (n.)",
+    "pronunciation": "ইনভেকটিভ",
+    "banglaMeaning": "গালিগালাজ; কটূক্তি",
+    "englishSynonym": "abuse",
+    "specialNotes": ""
+  },
+  {
+    "id": 191,
+    "word": "Irascible",
+    "pronunciation": "ইরাসিবল",
+    "banglaMeaning": "বদমেজাজি; সহজে রেগে যায় এমন",
+    "englishSynonym": "irritable; easily angered",
+    "specialNotes": ""
+  },
+  {
+    "id": 192,
+    "word": "Irresolute",
+    "pronunciation": "ইরেজোলিউট",
+    "banglaMeaning": "সিদ্ধান্তহীন; দুর্বলচিত্ত",
+    "englishSynonym": "uncertain how to act; weak",
+    "specialNotes": ""
+  },
+  {
+    "id": 193,
+    "word": "Itinerary",
+    "pronunciation": "আইটিনারারি",
+    "banglaMeaning": "ভ্রমণসূচি",
+    "englishSynonym": "plan of a trip",
+    "specialNotes": ""
+  },
+  {
+    "id": 194,
+    "word": "Laconic",
+    "pronunciation": "ল্যাকনিক",
+    "banglaMeaning": "সংক্ষিপ্তভাষী",
+    "englishSynonym": "brief and to the point",
+    "specialNotes": ""
+  },
+  {
+    "id": 195,
+    "word": "Lassitude",
+    "pronunciation": "ল্যাসিটিউড",
+    "banglaMeaning": "ক্লান্তি; অবসাদ",
+    "englishSynonym": "languor; weariness",
+    "specialNotes": ""
+  },
+  {
+    "id": 196,
+    "word": "Latent",
+    "pronunciation": "লেটেন্ট",
+    "banglaMeaning": "সুপ্ত; গোপন",
+    "englishSynonym": "potential but undeveloped; dormant; hidden",
+    "specialNotes": ""
+  },
+  {
+    "id": 197,
+    "word": "Laud (v.)",
+    "pronunciation": "লড",
+    "banglaMeaning": "প্রশংসা করা",
+    "englishSynonym": "praise",
+    "specialNotes": ""
+  },
+  {
+    "id": 198,
+    "word": "Lethargic",
+    "pronunciation": "লেথার্জিক",
+    "banglaMeaning": "অলস; ঝিমানো",
+    "englishSynonym": "drowsy; dull",
+    "specialNotes": ""
+  },
+  {
+    "id": 199,
+    "word": "Levee",
+    "pronunciation": "লেভি",
+    "banglaMeaning": "বন্যা প্রতিরোধী বাঁধ",
+    "englishSynonym": "stone embankment to prevent flooding",
+    "specialNotes": ""
+  },
+  {
+    "id": 200,
+    "word": "Levity",
+    "pronunciation": "লেভিটি",
+    "banglaMeaning": "হালকাভাব; গাম্ভীর্যের অভাব",
+    "englishSynonym": "lack of seriousness or steadiness; frivolity",
+    "specialNotes": ""
+  },
+  {
+    "id": 201,
+    "word": "Log",
+    "pronunciation": "লগ",
+    "banglaMeaning": "দৈনিক নথি; রেকর্ড",
+    "englishSynonym": "record of a voyage or flight; record of day-to-day activities",
+    "specialNotes": ""
+  },
+  {
+    "id": 202,
+    "word": "Loquacious",
+    "pronunciation": "লোকুয়েশাস",
+    "banglaMeaning": "বাচাল",
+    "englishSynonym": "talkative",
+    "specialNotes": ""
+  },
+  {
+    "id": 203,
+    "word": "Lucid",
+    "pronunciation": "লুসিড",
+    "banglaMeaning": "স্পষ্ট; সহজে বোঝা যায় এমন",
+    "englishSynonym": "easily understood; clear; intelligible",
+    "specialNotes": ""
+  },
+  {
+    "id": 204,
+    "word": "Luminous",
+    "pronunciation": "লুমিনাস",
+    "banglaMeaning": "আলোকোজ্জ্বল",
+    "englishSynonym": "shining; issuing light",
+    "specialNotes": ""
+  },
+  {
+    "id": 205,
+    "word": "Magnanimity",
+    "pronunciation": "ম্যাগনানিমিটি",
+    "banglaMeaning": "মহানুভবতা; উদারতা",
+    "englishSynonym": "generosity",
+    "specialNotes": ""
+  },
+  {
+    "id": 206,
+    "word": "Malingerer",
+    "pronunciation": "ম্যালিঙ্গারার",
+    "banglaMeaning": "কাজ এড়াতে অসুস্থতার ভানকারী",
+    "englishSynonym": "one who feigns illness to escape duty",
+    "specialNotes": ""
+  },
+  {
+    "id": 207,
+    "word": "Malleable",
+    "pronunciation": "ম্যালিয়েবল",
+    "banglaMeaning": "নমনীয়; সহজে প্রভাবিত হয় এমন",
+    "englishSynonym": "capable of being shaped by pounding; impressionable",
+    "specialNotes": ""
+  },
+  {
+    "id": 208,
+    "word": "Maverick",
+    "pronunciation": "ম্যাভেরিক",
+    "banglaMeaning": "বিদ্রোহী; স্বাধীনচেতা ব্যক্তি",
+    "englishSynonym": "rebel; nonconformist",
+    "specialNotes": ""
+  },
+  {
+    "id": 209,
+    "word": "Mendacious",
+    "pronunciation": "মেনডেশাস",
+    "banglaMeaning": "মিথ্যাবাদী",
+    "englishSynonym": "lying; habitually dishonest",
+    "specialNotes": ""
+  },
+  {
+    "id": 210,
+    "word": "Metamorphosis",
+    "pronunciation": "মেটামরফোসিস",
+    "banglaMeaning": "রূপান্তর",
+    "englishSynonym": "change of form",
+    "specialNotes": ""
+  },
+  {
+    "id": 211,
+    "word": "Meticulous",
+    "pronunciation": "মেটিকুলাস",
+    "banglaMeaning": "অত্যন্ত সতর্ক; খুঁতখুঁতে",
+    "englishSynonym": "excessively careful; painstaking; scrupulous",
+    "specialNotes": ""
+  },
+  {
+    "id": 212,
+    "word": "Misanthrope",
+    "pronunciation": "মিসানথ্রোপ",
+    "banglaMeaning": "মানববিদ্বেষী ব্যক্তি",
+    "englishSynonym": "one who hates mankind",
+    "specialNotes": ""
+  },
+  {
+    "id": 213,
+    "word": "Mitigate",
+    "pronunciation": "মিটিগেট",
+    "banglaMeaning": "প্রশমিত করা; কমিয়ে আনা",
+    "englishSynonym": "appease; moderate",
+    "specialNotes": ""
+  },
+  {
+    "id": 214,
+    "word": "Mollify",
+    "pronunciation": "মলিফাই",
+    "banglaMeaning": "শান্ত করা",
+    "englishSynonym": "soothe",
+    "specialNotes": ""
+  },
+  {
+    "id": 215,
+    "word": "Morose",
+    "pronunciation": "মোরোস",
+    "banglaMeaning": "বিষণ্ন; বদমেজাজি",
+    "englishSynonym": "ill-humored; sullen; melancholy",
+    "specialNotes": ""
+  },
+  {
+    "id": 216,
+    "word": "Mundane",
+    "pronunciation": "মানডেন",
+    "banglaMeaning": "জাগতিক; সাধারণ",
+    "englishSynonym": "worldly as opposed to spiritual; everyday",
+    "specialNotes": ""
+  },
+  {
+    "id": 217,
+    "word": "Negate",
+    "pronunciation": "নেগেট",
+    "banglaMeaning": "অস্বীকার করা; বাতিল করা",
+    "englishSynonym": "cancel out; nullify; deny",
+    "specialNotes": ""
+  },
+  {
+    "id": 218,
+    "word": "Neophyte",
+    "pronunciation": "নিওফাইট",
+    "banglaMeaning": "নবাগত; শিক্ষানবিস",
+    "englishSynonym": "recent convert; beginner",
+    "specialNotes": ""
+  },
+  {
+    "id": 219,
+    "word": "Obdurate (adj.)",
+    "pronunciation": "অবডিউরেট",
+    "banglaMeaning": "একগুঁয়ে; অনমনীয়",
+    "englishSynonym": "stubborn",
+    "specialNotes": ""
+  },
+  {
+    "id": 220,
+    "word": "Obsequious",
+    "pronunciation": "অবসিকুইয়াস",
+    "banglaMeaning": "তোষামোদকারী; চাটুকার",
+    "englishSynonym": "lavishly attentive; servile; sycophantic",
+    "specialNotes": ""
+  },
+  {
+    "id": 221,
+    "word": "Obviate",
+    "pronunciation": "অবভিয়েট",
+    "banglaMeaning": "অপ্রয়োজনীয় করে তোলা; দূর করা",
+    "englishSynonym": "make unnecessary; get rid of",
+    "specialNotes": ""
+  },
+  {
+    "id": 222,
+    "word": "Occlude",
+    "pronunciation": "অক্লুড",
+    "banglaMeaning": "বন্ধ করা",
+    "englishSynonym": "shut; close",
+    "specialNotes": ""
+  },
+  {
+    "id": 223,
+    "word": "Officious",
+    "pronunciation": "অফিশাস",
+    "banglaMeaning": "অযাচিতভাবে সাহায্য করতে চায় এমন; নাক গলানো",
+    "englishSynonym": "meddlesome; excessively pushy in offering one's services",
+    "specialNotes": ""
+  },
+  {
+    "id": 224,
+    "word": "Onerous",
+    "pronunciation": "অনারাস",
+    "banglaMeaning": "কষ্টসাধ্য; বোঝাস্বরূপ",
+    "englishSynonym": "burdensome",
+    "specialNotes": ""
+  },
+  {
+    "id": 225,
+    "word": "Opprobrium",
+    "pronunciation": "অপ্রোব্রিয়াম",
+    "banglaMeaning": "নিন্দা; কুখ্যাতি",
+    "englishSynonym": "infamy; vilification",
+    "specialNotes": ""
+  },
+  {
+    "id": 226,
+    "word": "Oscillate",
+    "pronunciation": "অসিলেট",
+    "banglaMeaning": "দুলতে থাকা; ওঠানামা করা",
+    "englishSynonym": "vibrate; waver",
+    "specialNotes": ""
+  },
+  {
+    "id": 227,
+    "word": "Ostentatious",
+    "pronunciation": "অস্টেনটেশাস",
+    "banglaMeaning": "জাঁকজমকপূর্ণ; দেখনদারিপূর্ণ",
+    "englishSynonym": "showy; pretentious; trying to attract attention",
+    "specialNotes": ""
+  },
+  {
+    "id": 228,
+    "word": "Paragon",
+    "pronunciation": "প্যারাগন",
+    "banglaMeaning": "আদর্শ; উৎকৃষ্ট উদাহরণ",
+    "englishSynonym": "model of perfection",
+    "specialNotes": ""
+  },
+  {
+    "id": 229,
+    "word": "Partisan",
+    "pronunciation": "পার্টিজান",
+    "banglaMeaning": "পক্ষপাতদুষ্ট",
+    "englishSynonym": "one-sided; prejudiced; committed to a party",
+    "specialNotes": ""
+  },
+  {
+    "id": 230,
+    "word": "Pathological",
+    "pronunciation": "প্যাথোলজিক্যাল",
+    "banglaMeaning": "রোগসংক্রান্ত",
+    "englishSynonym": "pertaining to disease",
+    "specialNotes": ""
+  },
+  {
+    "id": 231,
+    "word": "Paucity",
+    "pronunciation": "পসিটি",
+    "banglaMeaning": "স্বল্পতা; অভাব",
+    "englishSynonym": "scarcity",
+    "specialNotes": ""
+  },
+  {
+    "id": 232,
+    "word": "Pedantic",
+    "pronunciation": "পিড্যান্টিক",
+    "banglaMeaning": "পাণ্ডিত্য জাহিরকারী",
+    "englishSynonym": "showing off learning; bookish",
+    "specialNotes": ""
+  },
+  {
+    "id": 233,
+    "word": "Penchant",
+    "pronunciation": "পেনচ্যান্ট",
+    "banglaMeaning": "প্রবল ঝোঁক; আগ্রহ",
+    "englishSynonym": "strong inclination; liking",
+    "specialNotes": ""
+  },
+  {
+    "id": 234,
+    "word": "Penury",
+    "pronunciation": "পেনিউরি",
+    "banglaMeaning": "চরম দারিদ্র্য; কৃপণতা",
+    "englishSynonym": "severe poverty; stinginess",
+    "specialNotes": ""
+  },
+  {
+    "id": 235,
+    "word": "Perennial",
+    "pronunciation": "পেরেনিয়াল",
+    "banglaMeaning": "বহুবর্ষজীবী; দীর্ঘস্থায়ী",
+    "englishSynonym": "something long-lasting",
+    "specialNotes": ""
+  },
+  {
+    "id": 236,
+    "word": "Perfidious",
+    "pronunciation": "পারফিডিয়াস",
+    "banglaMeaning": "বিশ্বাসঘাতক; অবিশ্বস্ত",
+    "englishSynonym": "treacherous; disloyal",
+    "specialNotes": ""
+  },
+  {
+    "id": 237,
+    "word": "Perfunctory",
+    "pronunciation": "পারফাংক্টরি",
+    "banglaMeaning": "দায়সারা; অনাগ্রহী",
+    "englishSynonym": "superficial; not thorough; lacking interest, care, or enthusiasm",
+    "specialNotes": ""
+  },
+  {
+    "id": 238,
+    "word": "Permeable",
+    "pronunciation": "পারমিয়েবল",
+    "banglaMeaning": "ভেদ্য; ছিদ্রযুক্ত",
+    "englishSynonym": "penetrable; porous; allowing liquids or gas to pass through",
+    "specialNotes": ""
+  },
+  {
+    "id": 239,
+    "word": "Pervasive",
+    "pronunciation": "পারভেসিভ",
+    "banglaMeaning": "সর্বব্যাপী",
+    "englishSynonym": "spread throughout",
+    "specialNotes": ""
+  },
+  {
+    "id": 240,
+    "word": "Phlegmatic",
+    "pronunciation": "ফ্লেগম্যাটিক",
+    "banglaMeaning": "শান্ত; নির্বিকার",
+    "englishSynonym": "calm; not easily disturbed",
+    "specialNotes": ""
+  },
+  {
+    "id": 241,
+    "word": "Piety",
+    "pronunciation": "পাইটি",
+    "banglaMeaning": "ধর্মভীরুতা; ভক্তি",
+    "englishSynonym": "devoutness; reverence for God",
+    "specialNotes": ""
+  },
+  {
+    "id": 242,
+    "word": "Placate",
+    "pronunciation": "প্লাকেট",
+    "banglaMeaning": "শান্ত করা; তুষ্ট করা",
+    "englishSynonym": "pacify; conciliate",
+    "specialNotes": ""
+  },
+  {
+    "id": 243,
+    "word": "Plasticity",
+    "pronunciation": "প্লাস্টিসিটি",
+    "banglaMeaning": "নমনীয়তা",
+    "englishSynonym": "ability to be molded",
+    "specialNotes": ""
+  },
+  {
+    "id": 244,
+    "word": "Platitude (n.)",
+    "pronunciation": "প্ল্যাটিটিউড",
+    "banglaMeaning": "গতানুগতিক মন্তব্য",
+    "englishSynonym": "trite remark; commonplace statement",
+    "specialNotes": ""
+  },
+  {
+    "id": 245,
+    "word": "Plethora",
+    "pronunciation": "প্লেথোরা",
+    "banglaMeaning": "প্রাচুর্য; আধিক্য",
+    "englishSynonym": "excess; overabundance",
+    "specialNotes": ""
+  },
+  {
+    "id": 246,
+    "word": "Plummet",
+    "pronunciation": "প্লামেট",
+    "banglaMeaning": "দ্রুত নিচে নেমে যাওয়া",
+    "englishSynonym": "fall sharply",
+    "specialNotes": ""
+  },
+  {
+    "id": 247,
+    "word": "Porous",
+    "pronunciation": "পোরাস",
+    "banglaMeaning": "ছিদ্রযুক্ত",
+    "englishSynonym": "full of pores; like a sieve",
+    "specialNotes": ""
+  },
+  {
+    "id": 248,
+    "word": "Pragmatic",
+    "pronunciation": "প্র্যাগম্যাটিক",
+    "banglaMeaning": "বাস্তববাদী",
+    "englishSynonym": "practical (as opposed to idealistic); concerned with the practical worth or impact of something",
+    "specialNotes": ""
+  },
+  {
+    "id": 249,
+    "word": "Preamble",
+    "pronunciation": "প্রিঅ্যাম্বল",
+    "banglaMeaning": "ভূমিকা; প্রস্তাবনা",
+    "englishSynonym": "introductory statement",
+    "specialNotes": ""
+  },
+  {
+    "id": 250,
+    "word": "Precarious",
+    "pronunciation": "প্রিকারিয়াস",
+    "banglaMeaning": "অনিশ্চিত; ঝুঁকিপূর্ণ",
+    "englishSynonym": "uncertain; risky",
+    "specialNotes": ""
+  },
+  {
+    "id": 251,
+    "word": "Precipitate (adj.)",
+    "pronunciation": "প্রেসিপিটেট",
+    "banglaMeaning": "হঠকারী; আকস্মিক",
+    "englishSynonym": "rash; premature; hasty; sudden",
+    "specialNotes": ""
+  },
+  {
+    "id": 252,
+    "word": "Precursor",
+    "pronunciation": "প্রিকার্সর",
+    "banglaMeaning": "অগ্রদূত; পূর্বসূরি",
+    "englishSynonym": "forerunner",
+    "specialNotes": ""
+  },
+  {
+    "id": 253,
+    "word": "Presumptuous",
+    "pronunciation": "প্রিজাম্পচুয়াস",
+    "banglaMeaning": "ঔদ্ধত্যপূর্ণ; ধৃষ্ট",
+    "englishSynonym": "arrogant; taking liberties",
+    "specialNotes": ""
+  },
+  {
+    "id": 254,
+    "word": "Prevaricate",
+    "pronunciation": "প্রিভ্যারিকেট",
+    "banglaMeaning": "মিথ্যা বলা",
+    "englishSynonym": "lie",
+    "specialNotes": ""
+  },
+  {
+    "id": 255,
+    "word": "Pristine",
+    "pronunciation": "প্রিস্টিন",
+    "banglaMeaning": "আদিম; অক্ষত",
+    "englishSynonym": "characteristic of earlier times; primitive; unspoiled",
+    "specialNotes": ""
+  },
+  {
+    "id": 256,
+    "word": "Probity",
+    "pronunciation": "প্রোবিটি",
+    "banglaMeaning": "সততা; নৈতিকতা",
+    "englishSynonym": "uprightness; incorruptibility",
+    "specialNotes": ""
+  },
+  {
+    "id": 257,
+    "word": "Problematic",
+    "pronunciation": "প্রবলেম্যাটিক",
+    "banglaMeaning": "সমস্যাযুক্ত; সন্দেহজনক",
+    "englishSynonym": "doubtful; unsettled; questionable; perplexing",
+    "specialNotes": ""
+  },
+  {
+    "id": 258,
+    "word": "Prodigal",
+    "pronunciation": "প্রডিগাল",
+    "banglaMeaning": "অপব্যয়ী",
+    "englishSynonym": "wasteful; reckless with money",
+    "specialNotes": ""
+  },
+  {
+    "id": 259,
+    "word": "Profound",
+    "pronunciation": "প্রোফাউন্ড",
+    "banglaMeaning": "গভীর",
+    "englishSynonym": "deep; not superficial; complete",
+    "specialNotes": ""
+  },
+  {
+    "id": 260,
+    "word": "Prohibitive",
+    "pronunciation": "প্রোহিবিটিভ",
+    "banglaMeaning": "নিষেধমূলক; অত্যন্ত ব্যয়বহুল",
+    "englishSynonym": "tending to prevent the purchase or use of something; inclined to prevent or forbid",
+    "specialNotes": ""
+  },
+  {
+    "id": 261,
+    "word": "Proliferate",
+    "pronunciation": "প্রোলিফারেট",
+    "banglaMeaning": "দ্রুত বৃদ্ধি পাওয়া; ছড়িয়ে পড়া",
+    "englishSynonym": "grow rapidly; spread; multiply",
+    "specialNotes": ""
+  },
+  {
+    "id": 262,
+    "word": "Propensity",
+    "pronunciation": "প্রোপেনসিটি",
+    "banglaMeaning": "স্বাভাবিক প্রবণতা",
+    "englishSynonym": "natural inclination",
+    "specialNotes": ""
+  },
+  {
+    "id": 263,
+    "word": "Propitiate",
+    "pronunciation": "প্রোপিশিয়েট",
+    "banglaMeaning": "প্রশমিত করা; সন্তুষ্ট করা",
+    "englishSynonym": "appease",
+    "specialNotes": ""
+  },
+  {
+    "id": 264,
+    "word": "Propriety",
+    "pronunciation": "প্রোপ্রাইটি",
+    "banglaMeaning": "শালীনতা; যথাযথ আচরণ",
+    "englishSynonym": "fitness; correct conduct",
+    "specialNotes": ""
+  },
+  {
+    "id": 265,
+    "word": "Proscribe",
+    "pronunciation": "প্রোস্ক্রাইব",
+    "banglaMeaning": "নির্বাসিত করা; নিষিদ্ধ করা",
+    "englishSynonym": "ostracize; banish; outlaw",
+    "specialNotes": ""
+  },
+  {
+    "id": 266,
+    "word": "Pungent",
+    "pronunciation": "পানজেন্ট",
+    "banglaMeaning": "ঝাঁঝালো; তীক্ষ্ণ",
+    "englishSynonym": "stinging; sharp in taste or smell; caustic",
+    "specialNotes": ""
+  },
+  {
+    "id": 267,
+    "word": "Qualified",
+    "pronunciation": "কোয়ালিফাইড",
+    "banglaMeaning": "সীমিত; শর্তযুক্ত",
+    "englishSynonym": "limited; restricted",
+    "specialNotes": ""
+  },
+  {
+    "id": 268,
+    "word": "Quibble",
+    "pronunciation": "কুইবল",
+    "banglaMeaning": "তুচ্ছ আপত্তি",
+    "englishSynonym": "minor objection or complaint",
+    "specialNotes": ""
+  },
+  {
+    "id": 269,
+    "word": "Quiescent",
+    "pronunciation": "কুয়াইএসেন্ট",
+    "banglaMeaning": "শান্ত; সুপ্ত; সাময়িকভাবে নিষ্ক্রিয়",
+    "englishSynonym": "at rest; dormant; temporarily inactive",
+    "specialNotes": ""
+  },
+  {
+    "id": 270,
+    "word": "Rarefied",
+    "pronunciation": "রেয়ারিফাইড",
+    "banglaMeaning": "পাতলা; কম ঘন",
+    "englishSynonym": "made less dense (of a gas)",
+    "specialNotes": ""
+  },
+  {
+    "id": 271,
+    "word": "Recalcitrant",
+    "pronunciation": "রিক্যালসিট্রান্ট",
+    "banglaMeaning": "অবাধ্য; একগুঁয়ে",
+    "englishSynonym": "obstinately stubborn; determined to resist authority; unruly",
+    "specialNotes": ""
+  },
+  {
+    "id": 272,
+    "word": "Recant",
+    "pronunciation": "রিক্যান্ট",
+    "banglaMeaning": "পূর্বের বক্তব্য প্রত্যাহার করা",
+    "englishSynonym": "disclaim or disavow; retract a previous statement; openly confess error",
+    "specialNotes": ""
+  },
+  {
+    "id": 273,
+    "word": "Recluse",
+    "pronunciation": "রিক্লুস",
+    "banglaMeaning": "নির্জনবাসী",
+    "englishSynonym": "hermit; loner",
+    "specialNotes": ""
+  },
+  {
+    "id": 274,
+    "word": "Recondite",
+    "pronunciation": "রিকন্ডাইট",
+    "banglaMeaning": "দুর্বোধ্য; গভীর",
+    "englishSynonym": "abstruse; profound; secret",
+    "specialNotes": ""
+  },
+  {
+    "id": 275,
+    "word": "Refractory",
+    "pronunciation": "রিফ্র্যাক্টরি",
+    "banglaMeaning": "অবাধ্য; নিয়ন্ত্রণ করা কঠিন",
+    "englishSynonym": "stubborn; unmanageable",
+    "specialNotes": ""
+  },
+  {
+    "id": 276,
+    "word": "Refute",
+    "pronunciation": "রিফিউট",
+    "banglaMeaning": "খণ্ডন করা",
+    "englishSynonym": "disprove",
+    "specialNotes": ""
+  },
+  {
+    "id": 277,
+    "word": "Relegate",
+    "pronunciation": "রেলিগেট",
+    "banglaMeaning": "নিম্ন অবস্থানে পাঠানো",
+    "englishSynonym": "banish to an inferior position; delegate; assign",
+    "specialNotes": ""
+  },
+  {
+    "id": 278,
+    "word": "Reproach",
+    "pronunciation": "রিপ্রোচ",
+    "banglaMeaning": "ভর্ৎসনা করা; অসন্তোষ প্রকাশ করা",
+    "englishSynonym": "express disapproval or disappointment",
+    "specialNotes": ""
+  },
+  {
+    "id": 279,
+    "word": "Reprobate",
+    "pronunciation": "রিপ্রোবেট",
+    "banglaMeaning": "নীতিহীন ব্যক্তি",
+    "englishSynonym": "person hardened in sin; devoid of a sense of decency",
+    "specialNotes": ""
+  },
+  {
+    "id": 280,
+    "word": "Repudiate",
+    "pronunciation": "রিপিউডিয়েট",
+    "banglaMeaning": "অস্বীকার করা; প্রত্যাখ্যান করা",
+    "englishSynonym": "disown; disavow",
+    "specialNotes": ""
+  },
+  {
+    "id": 281,
+    "word": "Rescind",
+    "pronunciation": "রিসিন্ড",
+    "banglaMeaning": "বাতিল করা",
+    "englishSynonym": "cancel",
+    "specialNotes": ""
+  },
+  {
+    "id": 282,
+    "word": "Resolution",
+    "pronunciation": "রেজোলিউশন",
+    "banglaMeaning": "দৃঢ় সংকল্প",
+    "englishSynonym": "determination",
+    "specialNotes": ""
+  },
+  {
+    "id": 283,
+    "word": "Resolve",
+    "pronunciation": "রিজলভ",
+    "banglaMeaning": "দৃঢ় সংকল্প; অটল মনোভাব",
+    "englishSynonym": "determination; firmness of purpose",
+    "specialNotes": ""
+  },
+  {
+    "id": 284,
+    "word": "Reticent",
+    "pronunciation": "রেটিসেন্ট",
+    "banglaMeaning": "স্বল্পভাষী; সংযত",
+    "englishSynonym": "reserved; uncommunicative; inclined to silence",
+    "specialNotes": ""
+  },
+  {
+    "id": 285,
+    "word": "Reverent",
+    "pronunciation": "রেভারেন্ট",
+    "banglaMeaning": "শ্রদ্ধাশীল",
+    "englishSynonym": "respectful; worshipful",
+    "specialNotes": ""
+  },
+  {
+    "id": 286,
+    "word": "Sage",
+    "pronunciation": "সেইজ",
+    "banglaMeaning": "প্রাজ্ঞ ব্যক্তি; জ্ঞানী",
+    "englishSynonym": "person celebrated for wisdom",
+    "specialNotes": ""
+  },
+  {
+    "id": 287,
+    "word": "Salubrious",
+    "pronunciation": "সালুব্রিয়াস",
+    "banglaMeaning": "স্বাস্থ্যকর",
+    "englishSynonym": "healthful",
+    "specialNotes": ""
+  },
+  {
+    "id": 288,
+    "word": "Sanction",
+    "pronunciation": "স্যাংশন",
+    "banglaMeaning": "অনুমোদন করা",
+    "englishSynonym": "approve; ratify",
+    "specialNotes": ""
+  },
+  {
+    "id": 289,
+    "word": "Satiate",
+    "pronunciation": "সেশিয়েট",
+    "banglaMeaning": "সম্পূর্ণ তৃপ্ত করা",
+    "englishSynonym": "satisfy fully",
+    "specialNotes": ""
+  },
+  {
+    "id": 290,
+    "word": "Saturate",
+    "pronunciation": "স্যাচুরেট",
+    "banglaMeaning": "সম্পূর্ণ ভিজিয়ে দেওয়া; পরিপূর্ণ করা",
+    "englishSynonym": "soak thoroughly",
+    "specialNotes": ""
+  },
+  {
+    "id": 291,
+    "word": "Savor",
+    "pronunciation": "সেইভার",
+    "banglaMeaning": "উপভোগ করা; স্বাদ গ্রহণ করা",
+    "englishSynonym": "enjoy; have a distinctive flavor, smell, or quality",
+    "specialNotes": ""
+  },
+  {
+    "id": 292,
+    "word": "Secrete",
+    "pronunciation": "সিক্রিট",
+    "banglaMeaning": "লুকিয়ে রাখা; নিঃসরণ করা",
+    "englishSynonym": "hide away or cache; produce and release a substance into an organism",
+    "specialNotes": ""
+  },
+  {
+    "id": 293,
+    "word": "Shard",
+    "pronunciation": "শার্ড",
+    "banglaMeaning": "ভাঙা টুকরো",
+    "englishSynonym": "fragment, generally of pottery",
+    "specialNotes": ""
+  },
+  {
+    "id": 294,
+    "word": "Skeptic",
+    "pronunciation": "স্কেপ্টিক",
+    "banglaMeaning": "সংশয়বাদী",
+    "englishSynonym": "doubter; person who suspends judgment until having examined evidence supporting a point of view",
+    "specialNotes": ""
+  },
+  {
+    "id": 295,
+    "word": "Solicitous",
+    "pronunciation": "সলিসিটাস",
+    "banglaMeaning": "উদ্বিগ্ন; যত্নশীল",
+    "englishSynonym": "worried; concerned",
+    "specialNotes": ""
+  },
+  {
+    "id": 296,
+    "word": "Soporific",
+    "pronunciation": "সোপোরিফিক",
+    "banglaMeaning": "নিদ্রাজনক",
+    "englishSynonym": "sleep-causing; marked by sleepiness",
+    "specialNotes": ""
+  },
+  {
+    "id": 297,
+    "word": "Specious",
+    "pronunciation": "স্পিশাস",
+    "banglaMeaning": "আপাতদৃষ্টিতে যুক্তিসঙ্গত কিন্তু বিভ্রান্তিকর",
+    "englishSynonym": "seemingly reasonable but incorrect; misleading (often intentionally)",
+    "specialNotes": ""
+  },
+  {
+    "id": 298,
+    "word": "Spectrum",
+    "pronunciation": "স্পেকট্রাম",
+    "banglaMeaning": "বর্ণালী",
+    "englishSynonym": "colored band produced when a beam of light passes through a prism",
+    "specialNotes": ""
+  },
+  {
+    "id": 299,
+    "word": "Sporadic",
+    "pronunciation": "স্পোরাডিক",
+    "banglaMeaning": "বিক্ষিপ্ত; অনিয়মিত",
+    "englishSynonym": "occurring irregularly",
+    "specialNotes": ""
+  },
+  {
+    "id": 300,
+    "word": "Stigma",
+    "pronunciation": "স্টিগমা",
+    "banglaMeaning": "কলঙ্ক; অপমানের চিহ্ন",
+    "englishSynonym": "token of disgrace; brand",
+    "specialNotes": ""
+  },
+  {
+    "id": 301,
+    "word": "Stint (v.)",
+    "pronunciation": "স্টিন্ট",
+    "banglaMeaning": "মিতব্যয়ী হওয়া; সীমা নির্ধারণ করা",
+    "englishSynonym": "be thrifty; set limits",
+    "specialNotes": ""
+  },
+  {
+    "id": 302,
+    "word": "Stipulate",
+    "pronunciation": "স্টিপিউলেট",
+    "banglaMeaning": "শর্ত আরোপ করা; নির্দিষ্ট করে বলা",
+    "englishSynonym": "make express conditions; specify",
+    "specialNotes": ""
+  },
+  {
+    "id": 303,
+    "word": "Stolid",
+    "pronunciation": "স্টলিড",
+    "banglaMeaning": "নির্বিকার; অনুভূতিহীন",
+    "englishSynonym": "dull; impassive",
+    "specialNotes": ""
+  },
+  {
+    "id": 304,
+    "word": "Striated",
+    "pronunciation": "স্ট্রাইয়েটেড",
+    "banglaMeaning": "ডোরাকাটা; সমান্তরাল রেখাযুক্ত",
+    "englishSynonym": "marked with parallel bands; grooved",
+    "specialNotes": ""
+  },
+  {
+    "id": 305,
+    "word": "Strut (v.)",
+    "pronunciation": "স্ট্রাট",
+    "banglaMeaning": "দম্ভভরে হাঁটা",
+    "englishSynonym": "pompous walk",
+    "specialNotes": ""
+  },
+  {
+    "id": 306,
+    "word": "Strut (n.)",
+    "pronunciation": "স্ট্রাট",
+    "banglaMeaning": "সহায়ক দণ্ড",
+    "englishSynonym": "supporting bar",
+    "specialNotes": ""
+  },
+  {
+    "id": 307,
+    "word": "Subpoena",
+    "pronunciation": "সাবপিনা",
+    "banglaMeaning": "আদালতের সমন",
+    "englishSynonym": "writ summoning a witness to appear",
+    "specialNotes": ""
+  },
+  {
+    "id": 308,
+    "word": "Subside",
+    "pronunciation": "সাবসাইড",
+    "banglaMeaning": "শান্ত হওয়া; কমে যাওয়া",
+    "englishSynonym": "settle down; descend; grow quiet",
+    "specialNotes": ""
+  },
+  {
+    "id": 309,
+    "word": "Substantiate",
+    "pronunciation": "সাবস্ট্যানশিয়েট",
+    "banglaMeaning": "প্রমাণ দ্বারা প্রতিষ্ঠা করা",
+    "englishSynonym": "establish by evidence; verify; support",
+    "specialNotes": ""
+  },
+  {
+    "id": 310,
+    "word": "Supersede",
+    "pronunciation": "সুপারসিড",
+    "banglaMeaning": "প্রতিস্থাপন করা; অচল করে দেওয়া",
+    "englishSynonym": "cause to be set aside; replace; make obsolete",
+    "specialNotes": ""
+  },
+  {
+    "id": 311,
+    "word": "Supposition",
+    "pronunciation": "সাপোজিশন",
+    "banglaMeaning": "অনুমান",
+    "englishSynonym": "hypothesis; surmise",
+    "specialNotes": ""
+  },
+  {
+    "id": 312,
+    "word": "Tacit",
+    "pronunciation": "ট্যাসিট",
+    "banglaMeaning": "প্রচ্ছন্ন; মুখে না বলা",
+    "englishSynonym": "understood; not put into words",
+    "specialNotes": ""
+  },
+  {
+    "id": 313,
+    "word": "Tangential",
+    "pronunciation": "ট্যানজেনশিয়াল",
+    "banglaMeaning": "পরোক্ষ; মূল বিষয় থেকে সরে যাওয়া",
+    "englishSynonym": "peripheral; only slightly connected; digressing",
+    "specialNotes": ""
+  },
+  {
+    "id": 314,
+    "word": "Tenuous",
+    "pronunciation": "টেনুয়াস",
+    "banglaMeaning": "ক্ষীণ; দুর্বল",
+    "englishSynonym": "thin; rare; slim",
+    "specialNotes": ""
+  },
+  {
+    "id": 315,
+    "word": "Tirade",
+    "pronunciation": "টাইরেড",
+    "banglaMeaning": "দীর্ঘ তিরস্কারমূলক বক্তৃতা",
+    "englishSynonym": "extended scolding; denunciation; harangue",
+    "specialNotes": ""
+  },
+  {
+    "id": 316,
+    "word": "Torpor",
+    "pronunciation": "টর্পর",
+    "banglaMeaning": "অবসন্নতা; জড়তা",
+    "englishSynonym": "lethargy; sluggishness; dormancy",
+    "specialNotes": ""
+  },
+  {
+    "id": 317,
+    "word": "Tortuous",
+    "pronunciation": "টরচুয়াস",
+    "banglaMeaning": "আঁকাবাঁকা; জটিল",
+    "englishSynonym": "winding; full of curves",
+    "specialNotes": ""
+  },
+  {
+    "id": 318,
+    "word": "Tractable",
+    "pronunciation": "ট্র্যাক্টেবল",
+    "banglaMeaning": "বাধ্য; সহজে নিয়ন্ত্রণযোগ্য",
+    "englishSynonym": "docile; easily managed",
+    "specialNotes": ""
+  },
+  {
+    "id": 319,
+    "word": "Transgression",
+    "pronunciation": "ট্রান্সগ্রেশন",
+    "banglaMeaning": "আইনভঙ্গ; পাপ",
+    "englishSynonym": "violation of a law; sin",
+    "specialNotes": ""
+  },
+  {
+    "id": 320,
+    "word": "Truculence",
+    "pronunciation": "ট্রুকুলেন্স",
+    "banglaMeaning": "আক্রমণাত্মক মনোভাব; হিংস্রতা",
+    "englishSynonym": "aggressiveness; ferocity",
+    "specialNotes": ""
+  },
+  {
+    "id": 321,
+    "word": "Vacillate",
+    "pronunciation": "ভ্যাসিলেট",
+    "banglaMeaning": "দোদুল্যমান থাকা",
+    "englishSynonym": "waver; fluctuate",
+    "specialNotes": ""
+  },
+  {
+    "id": 322,
+    "word": "Venerate",
+    "pronunciation": "ভেনারেট",
+    "banglaMeaning": "শ্রদ্ধা করা",
+    "englishSynonym": "revere",
+    "specialNotes": ""
+  },
+  {
+    "id": 323,
+    "word": "Veracious",
+    "pronunciation": "ভেরেশাস",
+    "banglaMeaning": "সত্যবাদী",
+    "englishSynonym": "truthful",
+    "specialNotes": ""
+  },
+  {
+    "id": 324,
+    "word": "Verbose",
+    "pronunciation": "ভারবোস",
+    "banglaMeaning": "অতিরিক্ত বাক্যবহুল",
+    "englishSynonym": "wordy",
+    "specialNotes": ""
+  },
+  {
+    "id": 325,
+    "word": "Viable",
+    "pronunciation": "ভায়েবল",
+    "banglaMeaning": "কার্যকর; বাস্তবায়নযোগ্য",
+    "englishSynonym": "practical or workable",
+    "specialNotes": ""
+  },
+  {
+    "id": 326,
+    "word": "Viscous",
+    "pronunciation": "ভিসকাস",
+    "banglaMeaning": "আঠালো; সান্দ্র",
+    "englishSynonym": "sticky; gluey",
+    "specialNotes": ""
+  },
+  {
+    "id": 327,
+    "word": "Vituperative (adj.)",
+    "pronunciation": "ভিটিউপারেটিভ",
+    "banglaMeaning": "গালিগালাজপূর্ণ; কটুভাষী",
+    "englishSynonym": "abusive; scolding",
+    "specialNotes": ""
+  },
+  {
+    "id": 328,
+    "word": "Volatile",
+    "pronunciation": "ভলাটাইল",
+    "banglaMeaning": "পরিবর্তনশীল; বিস্ফোরক; দ্রুত বাষ্পীভূত হয় এমন",
+    "englishSynonym": "changeable; explosive; evaporates rapidly",
+    "specialNotes": ""
+  },
+  {
+    "id": 329,
+    "word": "Warranted",
+    "pronunciation": "ওয়ারেন্টেড",
+    "banglaMeaning": "ন্যায্য; অনুমোদিত",
+    "englishSynonym": "justified; authorized",
+    "specialNotes": ""
+  },
+  {
+    "id": 330,
+    "word": "Wary",
+    "pronunciation": "ওয়ারি",
+    "banglaMeaning": "সতর্ক",
+    "englishSynonym": "very cautious",
+    "specialNotes": ""
+  },
+  {
+    "id": 331,
+    "word": "Welter",
+    "pronunciation": "ওয়েল্টার",
+    "banglaMeaning": "বিশৃঙ্খলা; এলোমেলো অবস্থা",
+    "englishSynonym": "turmoil; bewildering jumble",
+    "specialNotes": ""
+  },
+  {
+    "id": 332,
+    "word": "Whimsical",
+    "pronunciation": "হুইমজিক্যাল",
+    "banglaMeaning": "খামখেয়ালি; কল্পনাপ্রবণ",
+    "englishSynonym": "capricious; fanciful",
+    "specialNotes": ""
+  },
+  {
+    "id": 333,
+    "word": "Zealot",
+    "pronunciation": "জিলট",
+    "banglaMeaning": "উগ্র সমর্থক; অন্ধ অনুরাগী",
+    "englishSynonym": "fanatic; person who shows excessive zeal",
+    "specialNotes": ""
+  }
+]
